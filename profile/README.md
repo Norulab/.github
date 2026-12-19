@@ -16,6 +16,16 @@ We’re an independent studio in Spain. We design watch faces for screens rangin
 | **Papier** · Watchy V3 | [C++](https://github.com/Norulab/watchy-papier) | [Read the offline firmware guide](https://norulab.com/en/watch-faces/#papier-watchy-v3) |
 | **Méridien** · Bangle.js 1 and 2 | [JavaScript](https://github.com/Norulab/BangleApps/tree/master/apps/nmeridien) | [Open the Bangle.js emulator and installer](https://norulab.com/en/watch-faces/#meridien-banglejs2) |
 
+### One coastline, three displays
+
+Rivage · Crique Azur uses the same coastal drawing on three different screens. Compare the layouts or open the project for your watch.
+
+| Watch | Project | Studio guide |
+| --- | --- | --- |
+| Amazfit GTR 3 Pro | [Editor files](https://github.com/Norulab/Amazfit-Watchfaces/releases/tag/rivage-gtr3pro-1.0.2) | [Explore the 480 × 480 artwork and always-on display](https://norulab.com/en/watch-faces/#rivage-gtr3pro-editor) |
+| VeryFit IDW13 | [Profile 497](https://github.com/Norulab/VeryFit-Custom-Watchfaces/releases/tag/rivage-idw13-v0.1.0) | [Check the 240 × 284 layout and device profile](https://norulab.com/en/watch-faces/#rivage-veryfit-idw13) |
+| LilyGO T-Watch 2020 | [T-Watch release](https://github.com/Norulab/My-TTGO-Watchfaces/releases/tag/rivage-v1.0.0) | [Read the T-Watch installation notes](https://norulab.com/en/watch-faces/#rivage-t-watch) |
+
 ### Paid editions
 
 [<img src="https://norulab.com/garmin-watch-faces/assets/regulateur-cobalt-montres.webp" width="420" alt="Régulateur Cobalt for Garmin">](https://norulab.com/garmin-watch-faces/regulateur-cobalt/)
