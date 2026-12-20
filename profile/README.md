@@ -6,6 +6,12 @@ We’re an independent studio in Spain. We design watch faces for screens rangin
 
 [Commission a watch face or ask about licensing](https://norulab.com/en/watch-faces/#watch-face-licensing)
 
+### Try a design
+
+**Méridien** · Switch between local time and a second time zone in the Sensor Watch Pro simulator. Try the [Classic LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/classic/firmware.html?lang=en) or [Custom LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/custom/firmware.html?lang=en) in your browser.
+
+**Crique Azur** · [Find your watch or fitness band](https://norulab.com/en/watch-faces/crique-azur/) to download a free coastal background and see how to set it up. Your watch supplies the clock.
+
 ### Build a watch face
 
 | Project | Source | Try it |
