@@ -74,6 +74,14 @@ Choose a design to check compatible watches. On a computer, expand **Open Connec
 
 [Compare four palettes and check your round watch before buying on Google Play](https://norulab.com/en/watch-faces/papier-wear-os/).
 
+#### NØX on Wear OS 6 and later
+
+<a href="https://norulab.com/en/watch-faces/nox/"><img src="https://norulab.com/assets/portfolio/nox-wear.webp" width="180" alt="NØX awake, a pale creature floating in a dark lagoon beneath the time"></a> <a href="https://norulab.com/en/watch-faces/nox/"><img src="https://norulab.com/assets/portfolio/nox-wear-ambient.webp" width="180" alt="NØX in always-on mode, the same creature reduced to a silhouette"></a>
+
+The creature you shape in the Android game moves when your watch wakes. In the game’s workshop, choose to show it on your watch. [See both modes and get NØX on Google Play](https://norulab.com/en/watch-faces/nox/).
+
+For Garmin, [NØX Lagoon](https://norulab.com/garmin-watch-faces/nox-lagon/) is a separate free watch face.
+
 #### Twelve Wear OS designs in preview
 
 <a href="https://norulab.com/en/watch-faces/#wear-jonque"><img src="https://norulab.com/assets/portfolio/wear-jonque-active.png" width="116" alt="Jonque, a red sailboat between mountains"></a> <a href="https://norulab.com/en/watch-faces/#wear-grandduc"><img src="https://norulab.com/assets/portfolio/wear-grandduc-active.png" width="116" alt="Grand-duc, an owl above a digital clock"></a> <a href="https://norulab.com/en/watch-faces/#wear-morpho"><img src="https://norulab.com/assets/portfolio/wear-morpho-active.png" width="116" alt="Morpho, a blue butterfly with silver hands"></a> <a href="https://norulab.com/en/watch-faces/#wear-caldeira"><img src="https://norulab.com/assets/portfolio/wear-caldeira-active.png" width="116" alt="Caldeira, stacked digits above a volcano"></a>
