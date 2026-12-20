@@ -20,6 +20,14 @@ Wear a Garmin? [Compare ten paid watch faces](https://norulab.com/en/watch-faces
 
 **Crique Azur** · [Find your watch or fitness band](https://norulab.com/en/watch-faces/crique-azur/) to download a free coastal background and see how to set it up. Your watch supplies the clock.
 
+### Install a preview
+
+- **Watchy v2.0 with Chronos** · [Send Papier as a ZIP with Chronos Manager](https://norulab.com/en/watch-faces/#papier-chronos-watchy). This route keeps your Chronos firmware.
+- **Watchy v2.0 or V3** · [Switch between 15 Atelier faces with the side buttons](https://norulab.com/en/watch-faces/#atelier-watchy). This replaces the firmware. Check the board revision and back up your watch first.
+- **Xiaomi Smart Band 10, standard model** · [Open Rivage in AstroBox or download the FACE file](https://norulab.com/en/watch-faces/#rivage-smart-band-10). The date appears on the active screen and the time stays visible in always-on mode.
+
+These previews still need testing on physical watches.
+
 ### Build a watch face
 
 | Project | Source | Try it |
