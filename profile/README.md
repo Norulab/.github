@@ -12,7 +12,11 @@ We’re an independent studio in Spain. We design watch faces for screens rangin
 
 <a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-atelier-15.webp" width="640" alt="Atelier, fifteen Norulab designs shown on AsteroidOS"></a>
 
-Choose a face in [the Pebble store collection](https://norulab.com/en/watch-faces/#atelier-pebble) or [download one ZIP per design for AsteroidOS 2.2](https://norulab.com/en/watch-faces/#atelier-asteroidos). On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, switch between designs on the watch. [Find downloads for other watches](https://norulab.com/en/watch-faces/#atelier-direct).
+Choose a face in [the Pebble store collection](https://norulab.com/en/watch-faces/#atelier-pebble).
+
+On AsteroidOS, [choose a single design for 2.2](https://norulab.com/en/watch-faces/#atelier-asteroidos) or [get all 15 in one preview package for 2.0 and 2.1](https://norulab.com/en/watch-faces/#atelier-asteroidos-qt5).
+
+On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, switch between designs on the watch. [Find downloads for other watches](https://norulab.com/en/watch-faces/#atelier-direct).
 
 Wear a Garmin? [Compare ten paid watch faces](https://norulab.com/en/watch-faces/#atelier-garmin) and check compatible models before you buy.
 
