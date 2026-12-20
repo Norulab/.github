@@ -8,6 +8,12 @@ We’re an independent studio in Spain. We design watch faces for screens rangin
 
 ### Try a design
 
+**[Atelier · 15 free watch faces](https://norulab.com/en/watch-faces/#atelier-15)**
+
+<a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-atelier-15.webp" width="640" alt="Atelier, fifteen Norulab designs shown on AsteroidOS"></a>
+
+Choose a design in [the Pebble store collection](https://norulab.com/en/watch-faces/#atelier-pebble), try the switchable clock on Bangle.js, or [find downloads for other watches](https://norulab.com/en/watch-faces/#atelier-direct). Each device has its own files and installation steps.
+
 **Méridien** · Switch between local time and a second time zone in the Sensor Watch Pro simulator. Try the [Classic LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/classic/firmware.html?lang=en) or [Custom LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/custom/firmware.html?lang=en) in your browser.
 
 **Crique Azur** · [Find your watch or fitness band](https://norulab.com/en/watch-faces/crique-azur/) to download a free coastal background and see how to set it up. Your watch supplies the clock.
