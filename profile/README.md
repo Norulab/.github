@@ -18,7 +18,7 @@ Wear a Garmin? [Compare ten paid watch faces](https://norulab.com/en/watch-faces
 
 **Méridien** · Switch between local time and a second time zone in the Sensor Watch Pro simulator. Try the [Classic LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/classic/firmware.html?lang=en) or [Custom LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/custom/firmware.html?lang=en) in your browser.
 
-**Crique Azur** · [Find your watch or fitness band](https://norulab.com/en/watch-faces/crique-azur/) to download a free coastal background and see how to set it up. Your watch supplies the clock.
+**Crique Azur** · Download a free coastal background. Your watch supplies the clock. Follow the setup guide for [Samsung Galaxy Watch](https://norulab.com/en/watch-faces/crique-azur/#galaxy-watch-photos) or [Google Pixel Watch](https://norulab.com/en/watch-faces/crique-azur/#pixel-watch-photos), or [find another watch or band](https://norulab.com/en/watch-faces/crique-azur/). We haven’t tested the transfer on these watches yet.
 
 ### Install a preview
 
