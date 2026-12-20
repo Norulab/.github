@@ -1,4 +1,4 @@
-<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="72" height="72" alt="Norulab"></a>
+<a href="https://norulab.com/en/watch-faces/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="72" height="72" alt="Norulab"></a>
 
 ## Watch faces by Norulab
 
