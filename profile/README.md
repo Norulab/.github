@@ -57,4 +57,10 @@ On Garmin, [Régulateur Cobalt](https://norulab.com/garmin-watch-faces/regulateu
 
 [Compare four palettes and check your round watch before buying on Google Play](https://norulab.com/en/watch-faces/papier-wear-os/).
 
+#### Five Wear OS designs in preview
+
+<a href="https://norulab.com/en/watch-faces/#wear-jonque"><img src="https://norulab.com/assets/portfolio/wear-jonque-active.png" width="116" alt="Jonque, a red sailboat between mountains"></a> <a href="https://norulab.com/en/watch-faces/#wear-grandduc"><img src="https://norulab.com/assets/portfolio/wear-grandduc-active.png" width="116" alt="Grand-duc, an owl above a digital clock"></a> <a href="https://norulab.com/en/watch-faces/#wear-morpho"><img src="https://norulab.com/assets/portfolio/wear-morpho-active.png" width="116" alt="Morpho, a blue butterfly with silver hands"></a> <a href="https://norulab.com/en/watch-faces/#wear-caldeira"><img src="https://norulab.com/assets/portfolio/wear-caldeira-active.png" width="116" alt="Caldeira, stacked digits above a volcano"></a> <a href="https://norulab.com/en/watch-faces/#wear-nervure"><img src="https://norulab.com/assets/portfolio/wear-nervure-active.png" width="116" alt="Nervure, a jade dial with a small seconds hand"></a>
+
+[Compare the active and always-on displays](https://norulab.com/en/watch-faces/#wear-studio). Grand-duc closes its eyes in always-on mode. Jonque keeps just the outlines of the sails and mountains.
+
 [All watch faces](https://norulab.com/en/watch-faces/) · [Cadrans](https://norulab.com/fr/cadrans/) · [Esferas](https://norulab.com/es/esferas/) · [Esferes](https://norulab.com/ca/esferes/)
