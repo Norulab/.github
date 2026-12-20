@@ -46,10 +46,15 @@ Rivage · Crique Azur uses the same coastal drawing on three different screens. 
 
 ### Paid editions
 
-[<img src="https://norulab.com/garmin-watch-faces/assets/regulateur-cobalt-montres.webp" width="420" alt="Régulateur Cobalt for Garmin">](https://norulab.com/garmin-watch-faces/regulateur-cobalt/)
-[<img src="https://norulab.com/garmin-watch-faces/assets/rivage-montres.webp" width="420" alt="Rivage for Garmin">](https://norulab.com/garmin-watch-faces/rivage/)
+#### Garmin Connect IQ
 
-On Garmin, [Régulateur Cobalt](https://norulab.com/garmin-watch-faces/regulateur-cobalt/) gives the minute hand the central axis. [Rivage](https://norulab.com/garmin-watch-faces/rivage/) turns a coastline into coloured outlines in always-on mode.
+Choose a design to check compatible watches. On a computer, expand **Open Connect IQ on my phone** on the product page and scan the QR code. On mobile, use the store button.
+
+| Blue dials | Colour and contrast |
+| --- | --- |
+| <a href="https://norulab.com/garmin-watch-faces/regulateur-cobalt/"><img src="https://norulab.com/garmin-watch-faces/assets/regulateur-cobalt-montres.webp" width="360" alt="Régulateur Cobalt for Garmin"></a><br>**[Régulateur Cobalt](https://norulab.com/garmin-watch-faces/regulateur-cobalt/)**<br>A central hand marks the minutes against cobalt blue. Hours and seconds have their own dials. | <a href="https://norulab.com/garmin-watch-faces/rivage/"><img src="https://norulab.com/garmin-watch-faces/assets/rivage-montres.webp" width="360" alt="Rivage for Garmin"></a><br>**[Rivage](https://norulab.com/garmin-watch-faces/rivage/)**<br>A coastline turns into fine coloured outlines in always-on mode. |
+| <a href="https://norulab.com/garmin-watch-faces/double-barillet/"><img src="https://norulab.com/garmin-watch-faces/assets/double-barillet-montres.webp" width="360" alt="Double barillet for Garmin"></a><br>**[Double barillet](https://norulab.com/garmin-watch-faces/double-barillet/)**<br>Two champagne hands track your step goal and battery level. | <a href="https://norulab.com/garmin-watch-faces/sillage/"><img src="https://norulab.com/garmin-watch-faces/assets/sillage-montres.webp" width="360" alt="Sillage for Garmin"></a><br>**[Sillage](https://norulab.com/garmin-watch-faces/sillage/)**<br>Large ivory digits leave room for a step gauge and vermilion accents. |
+| <a href="https://norulab.com/garmin-watch-faces/sextant-de-nuit/"><img src="https://norulab.com/garmin-watch-faces/assets/sextant-de-nuit-montres.webp" width="360" alt="Sextant de nuit for Garmin"></a><br>**[Sextant de nuit](https://norulab.com/garmin-watch-faces/sextant-de-nuit/)**<br>Marine hands on glacier blue, with your steps just below. | <a href="https://norulab.com/garmin-watch-faces/gradins-de-jade/"><img src="https://norulab.com/garmin-watch-faces/assets/gradins-de-jade-montres.webp" width="360" alt="Gradins de jade for Garmin"></a><br>**[Gradins de jade](https://norulab.com/garmin-watch-faces/gradins-de-jade/)**<br>Three octagonal subdials frame a jade dial with champagne hands. |
 
 #### Papier on Wear OS
 
