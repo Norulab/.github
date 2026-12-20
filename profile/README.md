@@ -60,7 +60,7 @@ Rivage · Crique Azur uses the same coastal drawing on three different screens. 
 
 #### Garmin Connect IQ
 
-Choose a design to check compatible watches. On a computer, expand **Open Connect IQ on my phone** on the product page and scan the QR code. On mobile, use the store button.
+[Filter free and paid watch faces by Garmin model](https://norulab.com/en/watch-faces/garmin-collection/#finder) or choose a design below to check compatibility. On a computer, expand **Open Connect IQ on my phone** on the product page and scan the QR code. On mobile, use the store button.
 
 | Blue dials | Colour and contrast |
 | --- | --- |
