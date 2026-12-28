@@ -18,6 +18,8 @@ On AsteroidOS, [choose a single design for 2.2](https://norulab.com/en/watch-fac
 
 On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, switch between designs on the watch. [Find downloads for other watches](https://norulab.com/en/watch-faces/#atelier-direct).
 
+**简体中文安装指南** · [小米手环与 Amazfit](https://github.com/Norulab/Band-and-Bip/blob/main/README.zh-CN.md) · [华为 WATCH FIT 与手环](https://github.com/Norulab/Huawei-Atelier/blob/main/README.zh-CN.md) · [COROS PACE Pro](https://github.com/Norulab/coros-collection/blob/main/README.zh-CN.md) · [VeryFit](https://github.com/Norulab/veryfit-collection/blob/main/README.zh-CN.md) · [CMF Watch Pro 2](https://github.com/Norulab/cmf-collection/blob/main/README.zh-CN.md)
+
 Wear a Garmin? [Compare ten paid watch faces](https://norulab.com/en/watch-faces/#atelier-garmin) and check compatible models before you buy.
 
 **Méridien** · Switch between local time and a second time zone in the Sensor Watch Pro simulator. Try the [Classic LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/classic/firmware.html?lang=en) or [Custom LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/custom/firmware.html?lang=en) in your browser.
