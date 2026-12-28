@@ -76,6 +76,8 @@ Rivage · Crique Azur uses the same coastal drawing on three different screens. 
 
 [Compare four palettes and check your round watch before buying on Google Play](https://norulab.com/en/watch-faces/papier-wear-os/).
 
+<a href="https://wearosfaces.com/developer/362859-norulab"><img src="https://raw.githubusercontent.com/Norulab/.github/main/profile/wearosfaces-follow.png" width="203" height="60" alt="Follow Norulab on WearOS Faces"></a>
+
 #### NØX on Wear OS 6 and later
 
 <a href="https://norulab.com/en/watch-faces/nox/"><img src="https://norulab.com/assets/portfolio/nox-wear.webp" width="180" alt="NØX awake, a pale creature floating in a dark lagoon beneath the time"></a> <a href="https://norulab.com/en/watch-faces/nox/"><img src="https://norulab.com/assets/portfolio/nox-wear-ambient.webp" width="180" alt="NØX in always-on mode, the same creature reduced to a silhouette"></a>
