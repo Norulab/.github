@@ -66,6 +66,10 @@ Rivage · Crique Azur uses the same coastal drawing on three different screens. 
 
 [Filter free and paid watch faces by Garmin model](https://norulab.com/en/watch-faces/garmin-collection/#finder) or choose a design below to check compatibility. On a computer, expand **Open Connect IQ on my phone** on the product page and scan the QR code. On mobile, use the store button.
 
+**Heures vives** · Eight new Garmin watch faces. Check your model and preview each design before opening Connect IQ.
+
+[Portulan](https://norulab.com/garmin-watch-faces/portulan/) · [Diapason](https://norulab.com/garmin-watch-faces/diapason/) · [Panache royal](https://norulab.com/garmin-watch-faces/panache-royal/) · [Souffle bleu](https://norulab.com/garmin-watch-faces/souffle-bleu/) · [Transmission RS](https://norulab.com/garmin-watch-faces/transmission-rs/) · [Jardin du levant](https://norulab.com/garmin-watch-faces/jardin-du-levant/) · [Rosace de nuit](https://norulab.com/garmin-watch-faces/rosace-de-nuit/) · [Fleur de gel](https://norulab.com/garmin-watch-faces/fleur-de-gel/)
+
 | Blue dials | Colour and contrast |
 | --- | --- |
 | <a href="https://norulab.com/garmin-watch-faces/regulateur-cobalt/"><img src="https://norulab.com/garmin-watch-faces/assets/regulateur-cobalt-montres.webp" width="360" alt="Régulateur Cobalt for Garmin"></a><br>**[Régulateur Cobalt](https://norulab.com/garmin-watch-faces/regulateur-cobalt/)**<br>A central hand marks the minutes against cobalt blue. Hours and seconds have their own dials. | <a href="https://norulab.com/garmin-watch-faces/rivage/"><img src="https://norulab.com/garmin-watch-faces/assets/rivage-montres.webp" width="360" alt="Rivage for Garmin"></a><br>**[Rivage](https://norulab.com/garmin-watch-faces/rivage/)**<br>A coastline turns into fine coloured outlines in always-on mode. |
