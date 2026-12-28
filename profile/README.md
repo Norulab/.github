@@ -32,7 +32,7 @@ Wear a Garmin? [Compare ten paid watch faces](https://norulab.com/en/watch-faces
 - **Watchy v2.0 or V3** · [Switch between 15 Atelier faces with the side buttons](https://norulab.com/en/watch-faces/#atelier-watchy). This replaces the firmware. Check the board revision and back up your watch first.
 - **Xiaomi Smart Band 10, standard model** · [Open Rivage in AstroBox or download the FACE file](https://norulab.com/en/watch-faces/#rivage-smart-band-10). The date appears on the active screen and the time stays visible in always-on mode.
 
-These previews still need testing on physical watches.
+These previews still need testing on physical watches. If you try Papier, use the email link on the matching guide to report the transfer and first wake: [Chronos](https://norulab.com/en/watch-faces/#papier-chronos-watchy), [Watchy v2.0](https://norulab.com/en/watch-faces/#papier-watchy-v2), [Watchy V3](https://norulab.com/en/watch-faces/#papier-watchy-v3), [InfiniTime](https://norulab.com/en/watch-faces/#papier-pinetime-infinitime) or [wasp-os](https://norulab.com/en/watch-faces/#papier-pinetime-wasp-os).
 
 ### Build a watch face
 
