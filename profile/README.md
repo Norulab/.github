@@ -82,7 +82,7 @@ The creature you shape in the Android game moves when your watch wakes. In the g
 
 For Garmin, [NØX Lagoon](https://norulab.com/garmin-watch-faces/nox-lagon/) is a separate free watch face.
 
-#### Twelve Wear OS designs in preview
+#### Twelve more watch faces for Wear OS
 
 <a href="https://norulab.com/en/watch-faces/#wear-jonque"><img src="https://norulab.com/assets/portfolio/wear-jonque-active.png" width="116" alt="Jonque, a red sailboat between mountains"></a> <a href="https://norulab.com/en/watch-faces/#wear-grandduc"><img src="https://norulab.com/assets/portfolio/wear-grandduc-active.png" width="116" alt="Grand-duc, an owl above a digital clock"></a> <a href="https://norulab.com/en/watch-faces/#wear-morpho"><img src="https://norulab.com/assets/portfolio/wear-morpho-active.png" width="116" alt="Morpho, a blue butterfly with silver hands"></a> <a href="https://norulab.com/en/watch-faces/#wear-caldeira"><img src="https://norulab.com/assets/portfolio/wear-caldeira-active.png" width="116" alt="Caldeira, stacked digits above a volcano"></a>
 
@@ -90,6 +90,6 @@ For Garmin, [NØX Lagoon](https://norulab.com/garmin-watch-faces/nox-lagon/) is 
 
 <a href="https://norulab.com/en/watch-faces/#wear-etage24"><img src="https://norulab.com/assets/portfolio/wear-etage24-active.png" width="116" alt="Étage 24, a window for each hour"></a> <a href="https://norulab.com/en/watch-faces/#wear-marqueterie"><img src="https://norulab.com/assets/portfolio/wear-marqueterie-active.png" width="116" alt="Marqueterie, wood grain and a date window"></a> <a href="https://norulab.com/en/watch-faces/#wear-carrousel"><img src="https://norulab.com/assets/portfolio/wear-carrousel-active.png" width="116" alt="Carrousel de minuit, polished hands over a midnight blue tourbillon"></a> <a href="https://norulab.com/en/watch-faces/#wear-chicane"><img src="https://norulab.com/assets/portfolio/wear-chicane-active.png" width="116" alt="Chicane, a scarlet racing car between hours and minutes"></a>
 
-[Compare the active and always-on displays](https://norulab.com/en/watch-faces/#wear-studio). Grand-duc closes its eyes in always-on mode. Jonque keeps just the outlines of the sails and mountains.
+[Compare all 14 Wear OS designs and open their Google Play listings](https://norulab.com/en/watch-faces/wear-os/). [See the active and always-on displays](https://norulab.com/en/watch-faces/#wear-studio). Grand-duc closes its eyes in always-on mode. Jonque keeps just the outlines of the sails and mountains.
 
 [All watch faces](https://norulab.com/en/watch-faces/) · [Cadrans](https://norulab.com/fr/cadrans/) · [Esferas](https://norulab.com/es/esferas/) · [Esferes](https://norulab.com/ca/esferes/)
