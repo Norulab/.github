@@ -74,6 +74,8 @@ Rivage · Crique Azur uses the same coastal drawing on four different screens. C
 
 **Forerunner** · [55 — free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55#finder) · [265 — all compatible designs](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265#finder) · [265 — free only](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265&free=1#finder) · [165 — 17 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165&free=1#finder) · [165 Music — 17 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165m&free=1#finder)
 
+**fēnix** · [7 Pro — 17 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix7pro&free=1#finder) · [8 43 mm — 19 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix843mm&free=1#finder)
+
 **New on Connect IQ** · [L’Atelier polaire](https://apps.garmin.com/en-US/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) shows local time or the time in one of 25 cities. [Révérence](https://apps.garmin.com/en-US/apps/187e5fc6-dafe-4906-acc1-a305b4049190) captures a dancer taking a bow. Check your watch model on each store page.
 
 **Heures vives** · Eight new Garmin watch faces. Check your model and preview each design before opening Connect IQ.
