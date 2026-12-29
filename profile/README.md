@@ -36,12 +36,12 @@ Wear a Garmin? [Find 22 free watch faces](https://norulab.com/en/watch-faces/gar
 
 ### Install a preview
 
-- **Watchy v2.0 with Chronos** · [Send Papier as a ZIP with Chronos Manager](https://norulab.com/en/watch-faces/#papier-chronos-watchy). Keep the exact filename `papier.zip`. If your browser adds a number, rename it before uploading so Chronos can find the files. This route keeps your Chronos firmware.
+- **Watchy v2.0 with Chronos** · [Send Papier as a ZIP with Chronos Manager](https://norulab.com/en/watch-faces/#papier-chronos-watchy). Keep the exact filename `papier.zip`. If your browser adds a number, rename it before uploading so Chronos can find the files. This route keeps your Chronos firmware. [One physical Watchy v2.0 test](https://github.com/fbiego/dt78-esp32-firmware/issues/3#issuecomment-8196850427) by fbiego confirms transfer with Chronos Manager and a visible time and date. Restart behaviour still needs checking.
 - **Watchy v2.0 with CircuitPython** · [Volunteer for a battery and wake-up test](https://github.com/Norulab/watchy-papier#testing-papier-with-circuitpython-on-watchy-v20) of the local Papier prototype.
 - **Watchy v2.0 or V3** · [Switch between 15 Atelier faces with the side buttons](https://norulab.com/en/watch-faces/#atelier-watchy). This replaces the firmware. Check the board revision and back up your watch first.
 - **Xiaomi Smart Band 10, standard model** · [Open Rivage in AstroBox or download the FACE file](https://norulab.com/en/watch-faces/#rivage-smart-band-10). The date appears on the active screen and the time stays visible in always-on mode.
 
-These previews still need testing on physical watches. If you try Papier, use the email link on the matching guide to report the transfer and first wake: [Chronos](https://norulab.com/en/watch-faces/#papier-chronos-watchy), [Watchy v2.0](https://norulab.com/en/watch-faces/#papier-watchy-v2), [Watchy V3](https://norulab.com/en/watch-faces/#papier-watchy-v3), [InfiniTime](https://norulab.com/en/watch-faces/#papier-pinetime-infinitime) or [wasp-os](https://norulab.com/en/watch-faces/#papier-pinetime-wasp-os).
+Further hardware tests are welcome. If you try Papier, use the email link on the matching guide to report the transfer and first wake: [Chronos](https://norulab.com/en/watch-faces/#papier-chronos-watchy), [Watchy v2.0](https://norulab.com/en/watch-faces/#papier-watchy-v2), [Watchy V3](https://norulab.com/en/watch-faces/#papier-watchy-v3), [InfiniTime](https://norulab.com/en/watch-faces/#papier-pinetime-infinitime) or [wasp-os](https://norulab.com/en/watch-faces/#papier-pinetime-wasp-os).
 
 ### Build a watch face
 
