@@ -97,6 +97,9 @@ Each link opens the design on Norulab. The prices below are the US Connect IQ pr
 
 Both faces cost US$1.99 each in the US store. Compatible models include Forerunner 165 and 265, Venu 4, Venu X1 and fēnix 8 (43 mm). For a [Forerunner 55, browse compatible free designs](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55#finder).
 
+Français · [L’Atelier polaire](https://apps.garmin.com/fr-FR/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) · [Révérence](https://apps.garmin.com/fr-FR/apps/187e5fc6-dafe-4906-acc1-a305b4049190)  
+Español · [L’Atelier polaire](https://apps.garmin.com/es-ES/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) · [Révérence](https://apps.garmin.com/es-ES/apps/187e5fc6-dafe-4906-acc1-a305b4049190)
+
 <a href="https://apps.garmin.com/en-US/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab"><img width="220" src="https://raw.githubusercontent.com/Norulab/.github/main/profile/l-atelier-polaire-venu4-1.0.0.png" alt="L’Atelier polaire on Venu 4, Garmin simulator"></a> <a href="https://apps.garmin.com/en-US/apps/187e5fc6-dafe-4906-acc1-a305b4049190"><img width="220" src="https://raw.githubusercontent.com/Norulab/.github/main/profile/reverence-venu4-1.0.0.png" alt="Révérence on Venu 4, Garmin simulator"></a>
 
 **At dusk** · Watch the moon rise on [Arc sélène](https://norulab.com/garmin-watch-faces/arc-selene/) and [Heures de Passy](https://norulab.com/garmin-watch-faces/heures-de-passy/), or follow a fox across the snow on [Poudreuse](https://norulab.com/garmin-watch-faces/poudreuse/). Français · [Arc sélène](https://norulab.com/garmin-watch-faces/fr/arc-selene/) · [Heures de Passy](https://norulab.com/garmin-watch-faces/fr/heures-de-passy/) · [Poudreuse](https://norulab.com/garmin-watch-faces/fr/poudreuse/).
