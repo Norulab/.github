@@ -55,13 +55,14 @@ These previews still need testing on physical watches. If you try Papier, use th
 | **Méridien** · Sensor Watch Pro | [C for Second Movement](https://github.com/Norulab/second-movement) | [Set a second time zone](https://norulab.com/en/watch-faces/#meridien-sensor-watch) |
 | **Rivage** · T-Watch V3 | [lunokWatch](https://github.com/Norulab/lunokwatch) | [Check the firmware and board version](https://norulab.com/en/watch-faces/#rivage-lunokwatch) |
 
-### One coastline, three displays
+### One coastline, four displays
 
-Rivage · Crique Azur uses the same coastal drawing on three different screens. Compare the layouts or open the project for your watch.
+Rivage · Crique Azur uses the same coastal drawing on four different screens. Compare the layouts or open the project for your watch.
 
 | Watch | Project | Studio guide |
 | --- | --- | --- |
 | Amazfit GTR 3 Pro | [Editor files](https://github.com/Norulab/Amazfit-Watchfaces/releases/tag/rivage-gtr3pro-1.0.2) | [Explore the 480 × 480 artwork and always-on display](https://norulab.com/en/watch-faces/#rivage-gtr3pro-editor) |
+| CMF Watch Pro 2 | [FMC gallery](https://fmc.tools/market/jxvi4nmvevsnne5) | [Studio guide](https://norulab.com/en/watch-faces/#rivage-cmf) · [iPhone](https://github.com/Norulab/cmf-collection#fmc-companion-on-iphone) · [Android](https://github.com/Norulab/cmf-collection#android-community-gallery) |
 | VeryFit IDW13 | [Profile 497](https://github.com/Norulab/VeryFit-Custom-Watchfaces/releases/tag/rivage-idw13-v0.1.0) | [Check the 240 × 284 layout and device profile](https://norulab.com/en/watch-faces/#rivage-veryfit-idw13) |
 | LilyGO T-Watch 2020 | [T-Watch release](https://github.com/Norulab/My-TTGO-Watchfaces/releases/tag/rivage-v1.0.0) | [Read the T-Watch installation notes](https://norulab.com/en/watch-faces/#rivage-t-watch) |
 
