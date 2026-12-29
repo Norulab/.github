@@ -12,7 +12,7 @@ We’re an independent studio in Spain. We design watch faces for screens rangin
 
 <a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-atelier-15.webp" width="640" alt="Atelier, fifteen Norulab designs shown on AsteroidOS"></a>
 
-Choose a face in [the Pebble store collection](https://norulab.com/en/watch-faces/#atelier-pebble).
+Choose a face in [the Pebble store collection](https://norulab.com/en/watch-faces/#atelier-pebble). Explore [Bauhaus](https://norulab.com/en/watch-faces/#pebble-bauhaus) and [Magnétique](https://norulab.com/en/watch-faces/#pebble-magnetique) with direct links to the Pebble Appstore.
 
 On AsteroidOS, [choose a single design for 2.2](https://norulab.com/en/watch-faces/#atelier-asteroidos) or [get all 15 in one preview package for 2.0 and 2.1](https://norulab.com/en/watch-faces/#atelier-asteroidos-qt5).
 
