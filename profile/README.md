@@ -82,6 +82,8 @@ Rivage · Crique Azur uses the same coastal drawing on four different screens. C
 
 **New on Connect IQ** · [L’Atelier polaire](https://apps.garmin.com/en-US/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) shows local time or the time in one of 25 cities. [Révérence](https://apps.garmin.com/en-US/apps/187e5fc6-dafe-4906-acc1-a305b4049190) captures a dancer taking a bow. Check your watch model on each store page.
 
+<a href="https://apps.garmin.com/en-US/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab"><img width="220" src="https://raw.githubusercontent.com/Norulab/.github/main/profile/l-atelier-polaire-venu4-1.0.0.png" alt="L’Atelier polaire on Venu 4, Garmin simulator"></a> <a href="https://apps.garmin.com/en-US/apps/187e5fc6-dafe-4906-acc1-a305b4049190"><img width="220" src="https://raw.githubusercontent.com/Norulab/.github/main/profile/reverence-venu4-1.0.0.png" alt="Révérence on Venu 4, Garmin simulator"></a>
+
 **At dusk** · Watch the moon rise on [Arc sélène](https://norulab.com/garmin-watch-faces/arc-selene/) and [Heures de Passy](https://norulab.com/garmin-watch-faces/heures-de-passy/), or follow a fox across the snow on [Poudreuse](https://norulab.com/garmin-watch-faces/poudreuse/). Français · [Arc sélène](https://norulab.com/garmin-watch-faces/fr/arc-selene/) · [Heures de Passy](https://norulab.com/garmin-watch-faces/fr/heures-de-passy/) · [Poudreuse](https://norulab.com/garmin-watch-faces/fr/poudreuse/).
 
 **Heures vives** · Eight new Garmin watch faces. Check your model and preview each design before opening Connect IQ.
