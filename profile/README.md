@@ -93,6 +93,8 @@ Each link opens the design on Norulab. The prices below are the US Connect IQ pr
 
 **Venu 4** · [41 mm — free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=venu441mm&free=1#finder) · [45 mm — free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=venu445mm&free=1#finder)
 
+**Venu 4 · Both sizes** · Follow the last 24 hours of available pressure readings with [Fréquence](https://norulab.com/garmin-watch-faces/frequence/), watch a fox cross the snow in [Poudreuse](https://norulab.com/garmin-watch-faces/poudreuse/) or follow the Moon in [Arc sélène](https://norulab.com/garmin-watch-faces/arc-selene/).
+
 **fēnix** · [7 Pro — 17 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix7pro&free=1#finder) · [8 43 mm — 19 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix843mm&free=1#finder)
 
 **New on Connect IQ** · [L’Atelier polaire](https://apps.garmin.com/en-US/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) shows local time or the time in one of 25 cities. [Révérence](https://apps.garmin.com/en-US/apps/187e5fc6-dafe-4906-acc1-a305b4049190) captures a dancer taking a bow. Check your watch model on each store page.
