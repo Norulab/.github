@@ -12,7 +12,7 @@ We’re an independent studio in Spain. We design watch faces for screens rangin
 
 <a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-atelier-15.webp" width="640" alt="Atelier, fifteen Norulab designs shown on AsteroidOS"></a>
 
-Choose a face in [the Pebble store collection](https://norulab.com/en/watch-faces/#atelier-pebble). Explore [Bauhaus](https://norulab.com/en/watch-faces/#pebble-bauhaus) and [Magnétique](https://norulab.com/en/watch-faces/#pebble-magnetique) with direct links to the Pebble Appstore.
+Choose a face in [the Pebble store collection](https://norulab.com/en/watch-faces/#atelier-pebble). Explore [Bauhaus](https://norulab.com/en/watch-faces/#pebble-bauhaus) and [Magnétique](https://norulab.com/en/watch-faces/#pebble-magnetique) with direct links to the Pebble Appstore. [Schedule a rotation with Shapeshifter](https://github.com/Norulab/pebble-collection#schedule-a-rotation-with-shapeshifter).
 
 **Motel 59** · Compare the animated neon sign on [Garmin](https://norulab.com/garmin-watch-faces/motel-59/) and [Pebble](https://norulab.com/en/watch-faces/#pebble-motel-59). Both editions are free.
 
