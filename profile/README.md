@@ -67,6 +67,8 @@ Rivage · Crique Azur uses the same coastal drawing on three different screens. 
 
 [Filter free and paid watch faces by Garmin model](https://norulab.com/en/watch-faces/garmin-collection/#finder) or choose a design below to check compatibility. On a computer, expand **Open Connect IQ on my phone** on the product page and scan the QR code. On mobile, use the store button.
 
+**New on Connect IQ** · [L’Atelier polaire](https://apps.garmin.com/en-US/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) shows the time in Paris, Tokyo and New York. [Révérence](https://apps.garmin.com/en-US/apps/187e5fc6-dafe-4906-acc1-a305b4049190) captures a dancer taking a bow. Check your watch model on each store page.
+
 **Heures vives** · Eight new Garmin watch faces. Check your model and preview each design before opening Connect IQ.
 
 [Portulan](https://norulab.com/garmin-watch-faces/portulan/) · [Diapason](https://norulab.com/garmin-watch-faces/diapason/) · [Panache royal](https://norulab.com/garmin-watch-faces/panache-royal/) · [Souffle bleu](https://norulab.com/garmin-watch-faces/souffle-bleu/) · [Transmission RS](https://norulab.com/garmin-watch-faces/transmission-rs/) · [Jardin du levant](https://norulab.com/garmin-watch-faces/jardin-du-levant/) · [Rosace de nuit](https://norulab.com/garmin-watch-faces/rosace-de-nuit/) · [Fleur de gel](https://norulab.com/garmin-watch-faces/fleur-de-gel/)
