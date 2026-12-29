@@ -70,6 +70,8 @@ Rivage · Crique Azur uses the same coastal drawing on four different screens. C
 | VeryFit IDW13 | [Profile 497](https://github.com/Norulab/VeryFit-Custom-Watchfaces/releases/tag/rivage-idw13-v0.1.0) | [Check the 240 × 284 layout and device profile](https://norulab.com/en/watch-faces/#rivage-veryfit-idw13) |
 | LilyGO T-Watch 2020 | [T-Watch release](https://github.com/Norulab/My-TTGO-Watchfaces/releases/tag/rivage-v1.0.0) | [Read the T-Watch installation notes](https://norulab.com/en/watch-faces/#rivage-t-watch) |
 
+**Crique Azur on Amazfit** · [Eight photo guides for Zepp](https://github.com/Norulab/Band-and-Bip#amazfit-photo-backgrounds--crique-azur) · [简体中文](https://github.com/Norulab/Band-and-Bip/blob/main/README.zh-CN.md#amazfit-照片表盘--crique-azur). Choose your model before downloading the PNG.
+
 ### Paid editions
 
 #### Garmin Connect IQ
