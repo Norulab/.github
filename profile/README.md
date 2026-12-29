@@ -26,6 +26,8 @@ Wear a Garmin? [Compare ten paid watch faces](https://norulab.com/en/watch-faces
 
 **Crique Azur** · Download a free coastal background. Your watch supplies the clock. Follow the setup guide for [Samsung Galaxy Watch](https://norulab.com/en/watch-faces/crique-azur/#galaxy-watch-photos) or [Google Pixel Watch](https://norulab.com/en/watch-faces/crique-azur/#pixel-watch-photos), or [find another watch or band](https://norulab.com/en/watch-faces/crique-azur/). We haven’t tested the transfer on these watches yet.
 
+**Runmefit** · Choose the [S5 fitness band (80 × 160)](https://norulab.com/en/watch-faces/crique-azur/#runmefit-s5) or [GTS7 watch (320 × 386)](https://norulab.com/en/watch-faces/crique-azur/#runmefit-gts7) to download Crique Azur and see where to position the clock. For a custom design, [contact Norulab](https://norulab.com/en/watch-faces/#watch-face-licensing).
+
 ### Install a preview
 
 - **Watchy v2.0 with Chronos** · [Send Papier as a ZIP with Chronos Manager](https://norulab.com/en/watch-faces/#papier-chronos-watchy). Keep the exact filename `papier.zip`. If your browser adds a number, rename it before uploading so Chronos can find the files. This route keeps your Chronos firmware.
