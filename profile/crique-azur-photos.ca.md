@@ -1,0 +1,33 @@
+# Crique Azur · Fons per a rellotges i polseres
+
+Desa el PNG al mòbil. Cal comprovar la transferència al rellotge.
+
+## Samsung Galaxy Watch
+
+[Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · A Galaxy Wearable, obre les esferes del rellotge i tria Fotos o Imatges. Toca Edita, Fons, + i Galeria. Tria Crique Azur, ajusta’n l’enquadrament i desa els canvis.
+
+## Google Pixel Watch
+
+[Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · A l’aplicació Google Pixel Watch, obre les esferes, toca Afegeix i tria Fotos. Selecciona Crique Azur a Google Fotos, afegeix la imatge i desa l’esfera.
+
+## Huawei Watch Fit / Fit new / Fit 2
+
+[Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · Desa el PNG al telèfon. A Huawei Health, obre el dispositiu i ves a Esferes → Més → Les meves → Galeria. Si veus Les meves esferes, entra a Gestiona les esferes locals. Toca + per afegir la foto. Ajusta el retall rectangular perquè l’hora quedi sobre la zona de color crema. Desa l’esfera.
+
+## Samsung Galaxy Fit3
+
+[Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) · Al mòbil Android vinculat, obre Galaxy Wearable i entra a les esferes de la Fit3. Tria Fotos, obre les opcions de personalització i selecciona Crique Azur a la galeria. Comprova l’enquadrament i desa els canvis.
+
+## Xiaomi Smart Band 11 / NFC
+
+[Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-212x520.png) · A Mi Fitness, obre Dispositiu → Gestiona les pantalles de la polsera → Totes → Personalitzades. Descarrega una pantalla personalitzable. A la fitxa, toca Edita → Afegeix una foto. Tria el PNG, retalla’l, desa els canvis i toca Aplica per sincronitzar la polsera.
+
+## Runmefit S5
+
+[Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-s5.png) · Desa el PNG al mòbil. A Runmefit, obre la secció del dispositiu i ves a Watch Face Store → Photo Watch Faces → Add Background. Tria Crique Azur de la galeria. Col·loca l’hora en un color fosc sobre la zona de color crema, comprova la previsualització i toca Set as Current Watch Face.
+
+## Runmefit GTS7
+
+[Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-gts7.png) · Desa el PNG al mòbil. A Runmefit, obre la secció del dispositiu i ves a Watch Face Store → Photo Watch Faces → Add Background. Tria Crique Azur de la galeria. Col·loca l’hora en un color fosc sobre la zona de color crema, comprova la previsualització i toca Set as Current Watch Face.
+
+[Veure les esferes de Norulab](https://norulab.com/ca/esferes/)
