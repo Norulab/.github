@@ -18,6 +18,8 @@ Choose a face in [the Pebble store collection](https://norulab.com/en/watch-face
 
 On AsteroidOS, [choose a single design for 2.2](https://norulab.com/en/watch-faces/#atelier-asteroidos) or [get all 15 in one preview package for 2.0 and 2.1](https://norulab.com/en/watch-faces/#atelier-asteroidos-qt5).
 
+For **AsteroidOS 2.2**, clone the [community catalogue](https://github.com/AsteroidOS/unofficial-watchfaces), enter its directory and select ADB in the watch’s USB settings. Run `./watchface -a deploy norulab-bauhaus` for Bauhaus or `./watchface -a deploy norulab-papier` for Papier. Each command installs and activates the selected face. [Installation notes](https://wiki.asteroidos.org/index.php/Watchface_and_Package_Installation).
+
 On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, switch between designs on the watch. [Find downloads for other watches](https://norulab.com/en/watch-faces/#atelier-direct).
 
 **简体中文安装指南** · [小米手环与 Amazfit](https://github.com/Norulab/Band-and-Bip/blob/main/README.zh-CN.md) · [华为 WATCH FIT 与手环](https://github.com/Norulab/Huawei-Atelier/blob/main/README.zh-CN.md) · [COROS PACE Pro](https://github.com/Norulab/coros-collection/blob/main/README.zh-CN.md) · [VeryFit](https://github.com/Norulab/veryfit-collection/blob/main/README.zh-CN.md) · [CMF Watch Pro 2](https://github.com/Norulab/cmf-collection/blob/main/README.zh-CN.md)
