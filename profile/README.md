@@ -96,6 +96,8 @@ For a Forerunner 55, see [16 free alternatives](https://norulab.com/en/watch-fac
 
 **日本語** · [Xiaomi Smart Band 11 に Crique Azur を設定する](https://github.com/Norulab/.github/blob/main/profile/smart-band-11.ja.md) · [無料の背景画像](https://norulab.com/assets/portfolio/rivage-crique-azur-212x520.png)
 
+**Papier by Norulab** · 丸型の Wear OS 4 以降に対応。常時表示と4色のデザインを[ノルラボのサイトで確認](https://norulab.com/en/watch-faces/papier-wear-os/)できます（英語）。[Google Play 日本版](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.papier&hl=ja&gl=JP) · 400円の買い切り。
+
 **Runmefit** · Choose the [S5 fitness band (80 × 160)](https://norulab.com/en/watch-faces/crique-azur/#runmefit-s5) or [GTS7 watch (320 × 386)](https://norulab.com/en/watch-faces/crique-azur/#runmefit-gts7) to download Crique Azur and see where to position the clock. For a custom design, [contact Norulab](https://norulab.com/en/watch-faces/#watch-face-licensing).
 
 [Setup instructions for each model](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.md) · [Français](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.fr.md) · [Español](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.es.md) · [Català](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.ca.md)
