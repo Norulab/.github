@@ -28,6 +28,8 @@ Wear a Garmin? [Find 22 free watch faces](https://norulab.com/en/watch-faces/gar
 
 **Méridien** · Switch between local time and a second time zone in the Sensor Watch Pro simulator. Try the [Classic LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/classic/firmware.html?lang=en) or [Custom LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/custom/firmware.html?lang=en) in your browser.
 
+**Apple Watch** · [Use Crique Azur with the Photos face](https://norulab.com/en/watch-faces/crique-azur/#apple-watch) or [open the Facer edition](https://www.facer.io/watchface/smIXzNeEsj) for watchOS 11 or later.
+
 **Crique Azur** · Download a free coastal background. Your watch supplies the clock. Follow the setup guide for [Samsung Galaxy Watch](https://norulab.com/en/watch-faces/crique-azur/#galaxy-watch-photos) or [Google Pixel Watch](https://norulab.com/en/watch-faces/crique-azur/#pixel-watch-photos), or [find another watch or band](https://norulab.com/en/watch-faces/crique-azur/). We haven’t tested the transfer on these watches yet.
 
 **日本語** · [Xiaomi Smart Band 11 に Crique Azur を設定する](https://github.com/Norulab/.github/blob/main/profile/smart-band-11.ja.md) · [無料の背景画像](https://norulab.com/assets/portfolio/rivage-crique-azur-212x520.png)
