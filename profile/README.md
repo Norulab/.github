@@ -24,6 +24,8 @@ For **AsteroidOS 2.0 and 2.1** (Qt 5), download [Papier](https://norulab.com/ass
 
 On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, switch between designs on the watch. [Find downloads for other watches](https://norulab.com/en/watch-faces/#atelier-direct).
 
+**COROS PACE Pro · CorosLink** · [Français](https://github.com/Norulab/coros-collection/blob/main/README.fr.md) · [Español](https://github.com/Norulab/coros-collection/blob/main/README.es.md) · [Català](https://github.com/Norulab/coros-collection/blob/main/README.ca.md)
+
 **Xiaomi and Amazfit · Watch face downloads** · [Français](https://github.com/Norulab/Band-and-Bip/blob/main/README.fr.md) · [Español](https://github.com/Norulab/Band-and-Bip/blob/main/README.es.md) · [Català](https://github.com/Norulab/Band-and-Bip/blob/main/README.ca.md)
 
 **Huawei Watch Fit and Band · HWT downloads** · [Français](https://github.com/Norulab/Huawei-Atelier/blob/main/README.fr.md) · [Español](https://github.com/Norulab/Huawei-Atelier/blob/main/README.es.md) · [Català](https://github.com/Norulab/Huawei-Atelier/blob/main/README.ca.md)
