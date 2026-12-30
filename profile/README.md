@@ -16,7 +16,7 @@ Choose a face in [the Pebble store collection](https://norulab.com/en/watch-face
 
 **Find all 16 Pebble faces** · [Search Norulab on RePebbleSearch](https://repebblesearch.com/?q=Norulab&type=watchface) · [All Things Pebble](https://allthingspebble.saltedlolly.com/developers/norulab.html) · [Installation guides on Norulab](https://norulab.com/en/watch-faces/#atelier-pebble).
 
-[Open Source Android Apps](https://github.com/pcqpcq/open-source-android-apps/blob/master/categories/android_wear.md) lists Papier and the 15-face Pebble collection. [Download the PBW files](https://github.com/Norulab/pebble-collection/releases/latest) for installation from Android.
+[Open Source Android Apps](https://github.com/pcqpcq/open-source-android-apps/blob/master/categories/android_wear.md) lists Papier and the [15-face Pebble collection](https://opensourceandroid.dev/wear-os/norulab-pebble-collection). [Download the PBW files](https://github.com/Norulab/pebble-collection/releases/latest) for installation from Android.
 
 **Motel 59** · Compare the animated neon sign on [Garmin](https://norulab.com/garmin-watch-faces/motel-59/) and [Pebble](https://norulab.com/en/watch-faces/#pebble-motel-59). Both editions are free.
 
