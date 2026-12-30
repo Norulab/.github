@@ -1,10 +1,12 @@
 # Grues de jade · Tourbillon de forge
 
-Garmin Venu 4 45 mm · 1.1.0
+Garmin · 1.1.0
+
+Venu 4 41 / 45 mm · Venu X1 · Forerunner 165 / 265 / 265S / 965 · fēnix 8 43 mm
 
 ## Français
 
-Pour réduire le mouvement au réveil, choisis la deuxième option d’animation. La troisième coupe l’animation. Les modèles statiques peuvent ne pas afficher ce réglage.
+Pour réduire le mouvement au réveil, choisis la deuxième option d’animation. La troisième coupe l’animation. Le mouvement dure jusqu’à 1,6 seconde. Sur la Instinct 3 Solar 45 mm, le menu compact ne propose pas ce réglage.
 
 ### [Grues de jade](https://norulab.com/garmin-watch-faces/grues-de-jade/)
 
@@ -24,7 +26,7 @@ Pour réduire le mouvement au réveil, choisis la deuxième option d’animation
 
 ## Español
 
-Para reducir el movimiento al activar la pantalla, elige la segunda opción de animación. La tercera desactiva la animación. En los modelos estáticos puede faltar este ajuste.
+Para reducir el movimiento al activar la pantalla, elige la segunda opción de animación. La tercera desactiva la animación. El movimiento dura hasta 1,6 segundos. En el Instinct 3 Solar 45 mm, el menú compacto no incluye esta opción.
 
 ### [Grues de jade](https://norulab.com/garmin-watch-faces/grues-de-jade/)
 
@@ -44,7 +46,7 @@ Para reducir el movimiento al activar la pantalla, elige la segunda opción de a
 
 ## English
 
-Choose the second motion option for a gentler wake animation or the third to turn it off. Static models may omit this setting.
+Choose the second motion option for a gentler wake animation or the third to turn it off. Motion lasts up to 1.6 seconds. The compact settings on Instinct 3 Solar 45 mm omit this option.
 
 ### [Grues de jade](https://norulab.com/garmin-watch-faces/grues-de-jade/)
 
