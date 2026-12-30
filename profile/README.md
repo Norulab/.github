@@ -130,6 +130,17 @@ The same 480 × 480 PNG can be used as a photo background for [ARMODD Silentwatc
 
 **Kodak SW-7212 and SW-7215 · KODAK Smart** · [Download Crique Azur (466 × 466 PNG)](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png). Save the image and open Device → Watch Face Gallery → Custom Face → Custom Face → Background → Custom Background → Album/Camera. Select the image and choose digits or hands. [SW-7212 manual](https://trendslifestyle.pl/manuals/smartwatch/SW-7212%20IM.pdf#page=4) · [SW-7215 manual](https://trendslifestyle.pl/manuals/smartwatch/SW-7215%20IM.pdf#page=4) · [Norulab photo backgrounds](https://norulab.com/en/watch-faces/crique-azur/). Transfer is untested.
 
+**More Kodak watches** · Follow the same steps in KODAK Smart. On the SW-7213, SW-7203, SW-7204, SW-7209 and SW-7210, choose **Album** under Custom Background.
+
+| Model | Crique Azur PNG | Manual |
+|---|---|---|
+| SW-7211 | [466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) | [Page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7211%20IM.pdf#page=4) |
+| SW-7213 | [320 × 320](https://raw.githubusercontent.com/Norulab/.github/f263d1f2679f7f8f2ed0e54e41abdf44365ec348/profile/rivage-crique-azur-320x320.png) | [Page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7213%20IM.pdf#page=4) |
+| SW-7203 | [240 × 280](https://raw.githubusercontent.com/Norulab/.github/80df0f4810dee7c836288f9e6c02ec8c78c7f545/profile/rivage-crique-azur-240x280.png) | [Page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7203%20IM.pdf#page=4) |
+| SW-7204 | [240 × 240](https://raw.githubusercontent.com/Norulab/.github/3458a4115a0ffe6658cd206fe110f024e0ebf211/profile/rivage-crique-azur-240x240.png) | [Page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7204%20IM.pdf#page=4) |
+| SW-7209 | [356 × 400](https://raw.githubusercontent.com/Norulab/.github/3a13921c039f01d46f4bc7555cb12fcd5ac23391/profile/rivage-crique-azur-356x400.png) | [Page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7209%20IM.pdf#page=4) |
+| SW-7210 | [240 × 296](https://raw.githubusercontent.com/Norulab/.github/50b705572eac0bc211d5862a9022e5cc0a2077ef/profile/rivage-crique-azur-240x296.png) | [Page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7210%20IM.pdf#page=4) |
+
 Aligator manuals · [Watch GPS](https://www.aligator.cz/user/related_files/manual_aligator_watch_gps_aw12_cz_sk_en_de_pl_hu.pdf#page=78) · [GPS Maps](https://www.aligator.cz/user/related_files/manualgpsmaps2027_cz_sk_en_de_pl_hu.pdf#page=70) · [Sport GPS](https://www.aligator.cz/user/related_files/manualsportgps_czskendeplhu.pdf#page=43). [More backgrounds from Norulab](https://norulab.com/en/watch-faces/crique-azur/).
 
 [Setup instructions for each model](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.md) · [Français](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.fr.md) · [Español](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.es.md) · [Català](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.ca.md)
