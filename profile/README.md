@@ -137,6 +137,8 @@ Aligator manuals · [Watch GPS](https://www.aligator.cz/user/related_files/manua
 
 Further hardware tests are welcome. If you try Papier, use the email link on the matching guide to report the transfer and first wake: [Chronos](https://norulab.com/en/watch-faces/#papier-chronos-watchy), [Watchy v2.0](https://norulab.com/en/watch-faces/#papier-watchy-v2), [Watchy V3](https://norulab.com/en/watch-faces/#papier-watchy-v3), [InfiniTime](https://norulab.com/en/watch-faces/#papier-pinetime-infinitime) or [wasp-os](https://norulab.com/en/watch-faces/#papier-pinetime-wasp-os).
 
+**Bangle.js app loaders** · [Méridien 0.02 in the stable store](https://banglejs.com/apps/?id=nmeridien) · [Atelier 0.01 in the Espruino beta](https://espruino.github.io/BangleApps/?id=natelier) · [Phosphore 0.01 in the Norulab loader](https://norulab.github.io/BangleApps/?id=nphosphore). For setup instructions, choose Android or iPhone in the table below.
+
 ### Build a watch face
 
 | Project | Source | Try it |
