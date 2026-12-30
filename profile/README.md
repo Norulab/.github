@@ -24,6 +24,8 @@ For **AsteroidOS 2.0 and 2.1** (Qt 5), download [Papier](https://norulab.com/ass
 
 On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, switch between designs on the watch. [Find downloads for other watches](https://norulab.com/en/watch-faces/#atelier-direct).
 
+**CMF Watch Pro 2** · [Français](https://github.com/Norulab/cmf-collection/blob/main/README.fr.md) · [Español](https://github.com/Norulab/cmf-collection/blob/main/README.es.md) · [Català](https://github.com/Norulab/cmf-collection/blob/main/README.ca.md)
+
 **VeryFit IDW13 / IDW20** · [Français](https://github.com/Norulab/veryfit-collection/blob/main/README.fr.md) · [Español](https://github.com/Norulab/veryfit-collection/blob/main/README.es.md) · [Català](https://github.com/Norulab/veryfit-collection/blob/main/README.ca.md)
 
 **COROS PACE Pro · CorosLink** · [Français](https://github.com/Norulab/coros-collection/blob/main/README.fr.md) · [Español](https://github.com/Norulab/coros-collection/blob/main/README.es.md) · [Català](https://github.com/Norulab/coros-collection/blob/main/README.ca.md)
