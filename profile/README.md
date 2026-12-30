@@ -24,6 +24,8 @@ For **AsteroidOS 2.0 and 2.1** (Qt 5), download [Papier](https://norulab.com/ass
 
 On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, switch between designs on the watch. [Find downloads for other watches](https://norulab.com/en/watch-faces/#atelier-direct).
 
+**Huawei Watch Fit and Band · HWT downloads** · [Français](https://github.com/Norulab/Huawei-Atelier/blob/main/README.fr.md) · [Español](https://github.com/Norulab/Huawei-Atelier/blob/main/README.es.md) · [Català](https://github.com/Norulab/Huawei-Atelier/blob/main/README.ca.md)
+
 **简体中文安装指南** · [小米手环与 Amazfit](https://github.com/Norulab/Band-and-Bip/blob/main/README.zh-CN.md) · [华为 WATCH FIT 与手环](https://github.com/Norulab/Huawei-Atelier/blob/main/README.zh-CN.md) · [COROS PACE Pro](https://github.com/Norulab/coros-collection/blob/main/README.zh-CN.md) · [VeryFit](https://github.com/Norulab/veryfit-collection/blob/main/README.zh-CN.md) · [CMF Watch Pro 2](https://github.com/Norulab/cmf-collection/blob/main/README.zh-CN.md)
 
 **Atelier downloads** · [Pebble](https://github.com/Norulab/pebble-collection/releases/tag/v1.0.0) · [Watchy](https://github.com/Norulab/watchy-collection/releases/tag/v1.0.0) · [wasp-os](https://github.com/Norulab/wasp-os/releases/tag/atelier-v0.1.0) · [AsteroidOS](https://github.com/Norulab/unofficial-watchfaces/releases/tag/norulab-asteroidos-v1.0.0)
