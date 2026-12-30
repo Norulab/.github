@@ -216,6 +216,8 @@ Español · [L’Atelier polaire](https://apps.garmin.com/es-ES/apps/e5a8e232-3d
 
 [Polska · 13 tarcz Wear OS i ceny w Google Play](https://github.com/Norulab/.github/blob/main/profile/wear-os.pl.md)
 
+[日本 · Wear OS 文字盤13種類と Google Play の価格](https://github.com/Norulab/.github/blob/main/profile/wear-os.ja.md)
+
 <a href="https://wearosfaces.com/developer/362859-norulab"><img src="https://raw.githubusercontent.com/Norulab/.github/main/profile/wearosfaces-follow.png" width="203" height="60" alt="Follow Norulab on WearOS Faces"></a>
 
 [![Papier by Norulab, best of the week of Dec 21, 2026 on applauncher.dev](https://applauncher.dev/badge/week/2026-W52/papier-by-norulab.svg)](https://applauncher.dev/apps/papier-by-norulab/)
