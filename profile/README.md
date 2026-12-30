@@ -40,7 +40,7 @@ On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, sw
 
 **Open Source Alternatives** · [Papier for Watchy](https://www.opensourcealternatives.to/item/papier-for-watchy) · [Pebble collection](https://www.opensourcealternatives.to/item/norulab-pebble-collection) · [Watchy collection](https://www.opensourcealternatives.to/item/norulab-watchy-collection)
 
-[Guía en español · Phosphore en Garmin y Papier en Watchy V3 por USB](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-es.md)
+**USB · Phosphore / Papier** · [Español](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-es.md) · [Français](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-fr.md) · [Català](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-ca.md)
 
 **Atelier downloads** · [Pebble](https://github.com/Norulab/pebble-collection/releases/tag/v1.0.0) · [Watchy](https://github.com/Norulab/watchy-collection/releases/tag/v1.0.0) · [wasp-os](https://github.com/Norulab/wasp-os/releases/tag/atelier-v0.1.0) · [AsteroidOS](https://github.com/Norulab/unofficial-watchfaces/releases/tag/norulab-asteroidos-v1.0.0)
 
