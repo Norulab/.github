@@ -47,6 +47,12 @@ Wear a Garmin? [Find 22 free watch faces](https://norulab.com/en/watch-faces/gar
 - [Grues de jade](https://norulab.com/garmin-watch-faces/grues-de-jade/) · [Connect IQ](https://apps.garmin.com/en-US/apps/2a8d344f-2a2b-4b7d-afe8-32374e397579) · €2.99 in France and Spain
 - [Tourbillon de forge](https://norulab.com/garmin-watch-faces/tourbillon-de-forge/) · [Connect IQ](https://apps.garmin.com/en-US/apps/02cf6553-d429-4c72-8b3a-bf65cc67953a) · €2.49 in France and Spain
 
+Both designs support the following models. Browse the compatible collection for your watch.
+
+[Venu 4 45 mm](https://norulab.com/en/watch-faces/garmin-collection/?model=venu445mm#finder) · [Venu X1](https://norulab.com/en/watch-faces/garmin-collection/?model=venux1#finder) · [Forerunner 165](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165#finder) · [Forerunner 265](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265#finder) · [fēnix 8 43 mm](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix843mm#finder)
+
+For a Forerunner 55, see [15 free alternatives](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55&free=1#finder).
+
 **Three Garmin pairs on Connect IQ** · Each paid design supports 107 of the 265 device references supported by its free counterpart. Check your model before buying. US prices.
 
 - [Balise](https://apps.garmin.com/en-US/apps/56559d3e-8aad-4bbc-91a4-5bcfdcc00a84) · Free → [Méridien](https://apps.garmin.com/en-US/apps/aae8c216-6918-4555-9f4a-d833b3656505) · $2.49
