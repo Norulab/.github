@@ -93,6 +93,8 @@ For a Forerunner 55, see [16 free alternatives](https://norulab.com/en/watch-fac
 
 **Apple Watch** · [Use Crique Azur with the Photos face](https://norulab.com/en/watch-faces/crique-azur/#apple-watch) or [open the Facer edition](https://www.facer.io/watchface/smIXzNeEsj) for watchOS 11 or later.
 
+**Rivage** · [Facer for Wear OS](https://www.facer.io/watchface/pomNOD3WaF) · [TIMEFLIK](https://web.timeflik.com/watches/1GxsefPdFj) · [Norulab installation notes for Facer](https://norulab.com/en/watch-faces/#rivage-facer).
+
 [Download Crique Azur · PNG 736 × 896](https://norulab.com/assets/portfolio/rivage-crique-azur-apple-watch.png)
 
 - **English** · Save this version to Photos on your iPhone. In the Watch app, open Face Gallery, choose Photos and a style. Tap Select Photos and select Crique Azur from your library. Position the time over the cobalt area, adjust the crop and tap Add. [watchOS 26](https://support.apple.com/en-gb/guide/watch/apd501eb33b3/26/watchos/26) · [watchOS 27](https://support.apple.com/en-gb/guide/watch/apd501eb33b3/27/watchos/27)
