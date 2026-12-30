@@ -97,6 +97,8 @@ Each link opens the design on Norulab. The prices below are the US Connect IQ pr
 | [Éclisse](https://norulab.com/garmin-watch-faces/eclisse/) | [Double barillet](https://norulab.com/garmin-watch-faces/double-barillet/) | $1.99 |
 | [Palmette](https://norulab.com/garmin-watch-faces/palmette/) | [Rivage](https://norulab.com/garmin-watch-faces/rivage/) | $1.99 |
 
+**Venu 3** · [Browse compatible faces](https://norulab.com/en/watch-faces/garmin-collection/?model=venu3#finder) · [Free designs](https://norulab.com/en/watch-faces/garmin-collection/?model=venu3&free=1#finder) · [Phosphore](https://norulab.com/garmin-watch-faces/phosphore/) for seven-segment digits or [Fréquence](https://norulab.com/garmin-watch-faces/frequence/) for a 24-hour pressure chart.
+
 **Venu 4** · [41 mm — free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=venu441mm&free=1#finder) · [45 mm — free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=venu445mm&free=1#finder)
 
 **Venu 4 · Both sizes** · Follow the last 24 hours of available pressure readings with [Fréquence](https://norulab.com/garmin-watch-faces/frequence/), watch a fox cross the snow in [Poudreuse](https://norulab.com/garmin-watch-faces/poudreuse/) or follow the Moon in [Arc sélène](https://norulab.com/garmin-watch-faces/arc-selene/).
