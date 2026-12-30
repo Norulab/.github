@@ -48,6 +48,8 @@ On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, sw
 
 **Huawei Watch Fit and Band · HWT downloads** · [Français](https://github.com/Norulab/Huawei-Atelier/blob/main/README.fr.md) · [Español](https://github.com/Norulab/Huawei-Atelier/blob/main/README.es.md) · [Català](https://github.com/Norulab/Huawei-Atelier/blob/main/README.ca.md)
 
+[Compare four Band 8–10 designs in active and always-on modes](https://github.com/Norulab/Huawei-Atelier/blob/9bbb3f64af21fc7cdc435c5462b9160bb73b0944/band-8-10.png) · [Rivage · Crique Azur](https://norulab.com/en/watch-faces/#rivage-huawei-band-hwt)
+
 **简体中文安装指南** · [小米手环与 Amazfit](https://github.com/Norulab/Band-and-Bip/blob/main/README.zh-CN.md) · [华为 WATCH FIT 与手环](https://github.com/Norulab/Huawei-Atelier/blob/main/README.zh-CN.md) · [COROS PACE Pro](https://github.com/Norulab/coros-collection/blob/main/README.zh-CN.md) · [VeryFit](https://github.com/Norulab/veryfit-collection/blob/main/README.zh-CN.md) · [CMF Watch Pro 2](https://github.com/Norulab/cmf-collection/blob/main/README.zh-CN.md)
 
 **Open Source Alternatives** · [Papier for Watchy](https://www.opensourcealternatives.to/item/papier-for-watchy) · [Pebble collection](https://www.opensourcealternatives.to/item/norulab-pebble-collection) · [Watchy collection](https://www.opensourcealternatives.to/item/norulab-watchy-collection)
