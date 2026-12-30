@@ -6,17 +6,23 @@
 
 ## English
 
+The Forerunner 265, 265S and Venu 4 (45 mm) are supported. The Forerunner 55 and D2 Air X10 are outside the 107 compatible references.
+
 Choose **Data profile → Custom** to edit the three fields independently. For a simpler dial, set **Data field 2** to **Hidden**. The five presets below override all three fields. A dash means the reading is unavailable.
 
 On supported displays the dancer bows on wake. The pose stays still on MIP screens and in standby. Choose **Animation → Off** for a still pose.
 
 ## Français
 
+Les Forerunner 265, 265S et Venu 4 de 45 mm sont compatibles. La Forerunner 55 et la D2 Air X10 ne figurent pas parmi les 107 références prises en charge.
+
 Choisis **Profil des données → Personnalisé** pour régler les trois champs séparément. Pour alléger le cadran, règle **Donnée 2** sur **Masqué**. Les cinq profils ci-dessous remplacent les trois choix. Un tiret indique une mesure indisponible.
 
 Sur les écrans compatibles, la danseuse salue au réveil. La pose reste fixe sur les écrans MIP et en veille. Choisis **Animation → Désactivée** pour garder la pose fixe.
 
 ## Español
+
+Los Forerunner 265, 265S y Venu 4 de 45 mm son compatibles. El Forerunner 55 y el D2 Air X10 quedan fuera de las 107 referencias admitidas.
 
 Elige **Perfil de datos → Personalizado** para ajustar los tres campos por separado. Para simplificar la esfera, selecciona **Oculto** en **Campo 2**. Los cinco perfiles de la tabla sustituyen los tres valores. Un guion indica que el dato no está disponible.
 
