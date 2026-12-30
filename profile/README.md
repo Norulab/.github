@@ -74,6 +74,8 @@ Rivage · Crique Azur uses the same coastal drawing on four different screens. C
 | VeryFit IDW13 | [Profile 497](https://github.com/Norulab/VeryFit-Custom-Watchfaces/releases/tag/rivage-idw13-v0.1.0) | [Check the 240 × 284 layout and device profile](https://norulab.com/en/watch-faces/#rivage-veryfit-idw13) |
 | LilyGO T-Watch 2020 | [T-Watch release](https://github.com/Norulab/My-TTGO-Watchfaces/releases/tag/rivage-v1.0.0) | [Read the T-Watch installation notes](https://norulab.com/en/watch-faces/#rivage-t-watch) |
 
+**Crique Azur in Mi Fitness** · Choose the right PNG for [Smart Band 8, 9 and 10 Pro](https://github.com/Norulab/Band-and-Bip/blob/e1938e1dadb4977bf9077870178d6ad1721bcebd/README.md#xiaomi-smart-band-8-9-and-10-pro--photo-backgrounds) or [REDMI Watch and Xiaomi Watch](https://github.com/Norulab/Band-and-Bip/blob/e1938e1dadb4977bf9077870178d6ad1721bcebd/README.md#redmi-watch-and-xiaomi-watch--photo-backgrounds). 简体中文 · [小米手环](https://github.com/Norulab/Band-and-Bip/blob/e1938e1dadb4977bf9077870178d6ad1721bcebd/README.zh-CN.md#%E5%B0%8F%E7%B1%B3%E6%89%8B%E7%8E%AF-89-%E5%92%8C-10-pro--%E7%85%A7%E7%89%87%E8%83%8C%E6%99%AF) · [REDMI Watch 和 Xiaomi Watch](https://github.com/Norulab/Band-and-Bip/blob/e1938e1dadb4977bf9077870178d6ad1721bcebd/README.zh-CN.md#redmi-watch-%E5%92%8C-xiaomi-watch--%E7%85%A7%E7%89%87%E8%83%8C%E6%99%AF)
+
 **Crique Azur on Amazfit** · [Eight photo guides for Zepp](https://github.com/Norulab/Band-and-Bip#amazfit-photo-backgrounds--crique-azur) · [简体中文](https://github.com/Norulab/Band-and-Bip/blob/main/README.zh-CN.md#amazfit-照片表盘--crique-azur). Choose your model before downloading the PNG.
 
 ### Paid editions
