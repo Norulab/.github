@@ -46,6 +46,12 @@ Wear a Garmin? [Find 22 free watch faces](https://norulab.com/en/watch-faces/gar
 - [En marge](https://apps.garmin.com/en-US/apps/91fbd914-07ce-483f-baea-c048e8cdc5db) · Free → [Papier](https://apps.garmin.com/en-US/apps/ee3af2fc-dc16-4178-8491-b2b3469e9837) · $1.99
 - [Quai 08](https://apps.garmin.com/en-US/apps/61b9ae55-cffb-4514-a712-44e64c151cea) · Free → [Carrousel de minuit](https://apps.garmin.com/en-US/apps/faf86d8d-3174-40e0-b014-9e97082027a0) · $3.25
 
+| France | España | Prix / Precio |
+|---|---|---|
+| [Balise](https://apps.garmin.com/fr-FR/apps/56559d3e-8aad-4bbc-91a4-5bcfdcc00a84) → [Méridien](https://apps.garmin.com/fr-FR/apps/aae8c216-6918-4555-9f4a-d833b3656505) | [Balise](https://apps.garmin.com/es-ES/apps/56559d3e-8aad-4bbc-91a4-5bcfdcc00a84) → [Méridien](https://apps.garmin.com/es-ES/apps/aae8c216-6918-4555-9f4a-d833b3656505) | 2,99 € |
+| [En marge](https://apps.garmin.com/fr-FR/apps/91fbd914-07ce-483f-baea-c048e8cdc5db) → [Papier](https://apps.garmin.com/fr-FR/apps/ee3af2fc-dc16-4178-8491-b2b3469e9837) | [En marge](https://apps.garmin.com/es-ES/apps/91fbd914-07ce-483f-baea-c048e8cdc5db) → [Papier](https://apps.garmin.com/es-ES/apps/ee3af2fc-dc16-4178-8491-b2b3469e9837) | 2,49 € |
+| [Quai 08](https://apps.garmin.com/fr-FR/apps/61b9ae55-cffb-4514-a712-44e64c151cea) → [Carrousel de minuit](https://apps.garmin.com/fr-FR/apps/faf86d8d-3174-40e0-b014-9e97082027a0) | [Quai 08](https://apps.garmin.com/es-ES/apps/61b9ae55-cffb-4514-a712-44e64c151cea) → [Carrousel de minuit](https://apps.garmin.com/es-ES/apps/faf86d8d-3174-40e0-b014-9e97082027a0) | 3,99 € |
+
 **Méridien** · Switch between local time and a second time zone in the Sensor Watch Pro simulator. Try the [Classic LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/classic/firmware.html?lang=en) or [Custom LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/custom/firmware.html?lang=en) in your browser.
 
 **Apple Watch** · [Use Crique Azur with the Photos face](https://norulab.com/en/watch-faces/crique-azur/#apple-watch) or [open the Facer edition](https://www.facer.io/watchface/smIXzNeEsj) for watchOS 11 or later.
