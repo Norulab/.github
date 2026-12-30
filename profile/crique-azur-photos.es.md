@@ -6,9 +6,13 @@ Guarda el PNG en el teléfono. Falta comprobar la transferencia al reloj.
 
 [Descargar PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · En Galaxy Wearable, abre Esferas de reloj y elige Fotos o Imágenes. Toca Editar, Fondo, + y Galería. Elige Crique Azur, ajusta el encuadre y guarda los cambios.
 
+[Papier para Wear OS · esfera de pago](https://norulab.com/es/esferas/papier-wear-os/?from=galaxyphotos) · Para relojes redondos con Wear OS 4 o posterior compatibles con Watch Face Format versión 1. La hora respeta el formato de 12 o 24 horas del reloj.
+
 ## Google Pixel Watch
 
 [Descargar PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · En la aplicación Google Pixel Watch, abre Esferas de reloj, Añadir y Fotos. Selecciona Crique Azur en Google Fotos, añade la imagen y guarda la esfera.
+
+[Papier para Wear OS · esfera de pago](https://norulab.com/es/esferas/papier-wear-os/?from=pixelphotos) · Para relojes redondos con Wear OS 4 o posterior compatibles con Watch Face Format versión 1. La hora respeta el formato de 12 o 24 horas del reloj.
 
 ## Huawei Watch Fit / Fit new / Fit 2
 
