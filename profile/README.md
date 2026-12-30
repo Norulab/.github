@@ -212,6 +212,8 @@ Rivage · Crique Azur uses the same coastal drawing on four different screens. C
 
 **Forerunner 255 and 255S** · [18 free watch faces for the 255](https://norulab.com/en/watch-faces/free-garmin-watch-faces/?model=fr255#finder) · [16 for the 255S](https://norulab.com/en/watch-faces/free-garmin-watch-faces/?model=fr255s#finder) · [Compare both sizes and the Music editions](https://norulab.com/en/blog/garmin-forerunner-255-255s-free-watch-faces/). Bauhaus and Éclisse are the two extra choices on the 255. [24 paid designs by case size](https://github.com/Norulab/.github/blob/main/profile/forerunner-255.md). · [Français](https://github.com/Norulab/.github/blob/main/profile/forerunner-255.fr.md) · [Español](https://github.com/Norulab/.github/blob/main/profile/forerunner-255.es.md) · [Català](https://github.com/Norulab/.github/blob/main/profile/forerunner-255.ca.md) · [Čeština](https://github.com/Norulab/.github/blob/main/profile/forerunner-255.cs.md) · [Polski](https://github.com/Norulab/.github/blob/main/profile/forerunner-255.pl.md)
 
+**fēnix 6, 6 Pro and 6X Pro** · [Check all 12 part numbers before buying](https://github.com/Norulab/.github/blob/main/profile/fenix6.md) or find your free Phosphore USB file.
+
 [See Palmette in active and always-on mode on the Forerunner 265S](https://norulab.com/en/blog/free-garmin-watch-faces-venu-forerunner/). The guide compares free designs for the 165, 265 and 965.
 
 **Forerunner 265 · Four pairs to explore**
