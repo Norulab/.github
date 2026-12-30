@@ -6,17 +6,23 @@
 
 ## English
 
+The Forerunner 265, 265S and Venu 4 (45 mm) are supported. The Forerunner 55 and D2 Air X10 are outside the 107 compatible references.
+
 In the watch face settings, choose **Reference city → TYO · Tokyo** to show Tokyo time and date in the centre. The selected city moves to the top of the ring. Choose **Watch local time** to return to the watch clock.
 
 Leave **City time correction** on **Automatic** for the built-in seasonal rules. If a local rule changes, you can adjust the city by +1 h or −1 h. Paris and Madrid share one position on the ring.
 
 ## Français
 
+Les Forerunner 265, 265S et Venu 4 de 45 mm sont compatibles. La Forerunner 55 et la D2 Air X10 ne figurent pas parmi les 107 références prises en charge.
+
 Dans les réglages du cadran, choisis **Ville de référence → TYO · Tokyo** pour afficher l’heure et la date de Tokyo au centre. La ville choisie passe à midi sur la couronne. Pour revenir à l’heure de la montre, sélectionne **Heure locale de la montre**.
 
 Laisse **Correction de la ville** sur **Automatique** pour appliquer les règles saisonnières intégrées. Si une règle locale change, tu peux décaler l’heure de la ville de +1 h ou −1 h. Paris et Madrid partagent un emplacement.
 
 ## Español
+
+Los Forerunner 265, 265S y Venu 4 de 45 mm son compatibles. El Forerunner 55 y el D2 Air X10 quedan fuera de las 107 referencias admitidas.
 
 En los ajustes de la esfera, elige **Ciudad de referencia → TYO · Tokyo** para ver la hora y la fecha de Tokio en el centro. La ciudad elegida pasa a la parte superior del anillo. Selecciona **Hora local del reloj** para volver a la hora del reloj.
 
