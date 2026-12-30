@@ -32,6 +32,8 @@ Wear a Garmin? [Find 22 free watch faces](https://norulab.com/en/watch-faces/gar
 
 **Crique Azur** · Download a free coastal background. Your watch supplies the clock. Follow the setup guide for [Samsung Galaxy Watch](https://norulab.com/en/watch-faces/crique-azur/#galaxy-watch-photos) or [Google Pixel Watch](https://norulab.com/en/watch-faces/crique-azur/#pixel-watch-photos), or [find another watch or band](https://norulab.com/en/watch-faces/crique-azur/). We haven’t tested the transfer on these watches yet.
 
+**Crique Azur on fitness bands** · Download the free background sized for [Huawei Watch Fit and Fit 2](https://norulab.com/en/watch-faces/crique-azur/#huawei-fit-gallery), [Samsung Galaxy Fit3](https://norulab.com/en/watch-faces/crique-azur/#galaxy-fit3) or [Xiaomi Smart Band 11 and NFC](https://norulab.com/en/watch-faces/crique-azur/#mi-band-11).
+
 **日本語** · [Xiaomi Smart Band 11 に Crique Azur を設定する](https://github.com/Norulab/.github/blob/main/profile/smart-band-11.ja.md) · [無料の背景画像](https://norulab.com/assets/portfolio/rivage-crique-azur-212x520.png)
 
 **Runmefit** · Choose the [S5 fitness band (80 × 160)](https://norulab.com/en/watch-faces/crique-azur/#runmefit-s5) or [GTS7 watch (320 × 386)](https://norulab.com/en/watch-faces/crique-azur/#runmefit-gts7) to download Crique Azur and see where to position the clock. For a custom design, [contact Norulab](https://norulab.com/en/watch-faces/#watch-face-licensing).
