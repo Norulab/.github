@@ -185,7 +185,7 @@ Each link opens the design on Norulab. The prices below are the US Connect IQ pr
 | [Éclisse](https://norulab.com/garmin-watch-faces/eclisse/) | [Double barillet](https://norulab.com/garmin-watch-faces/double-barillet/) | $1.99 |
 | [Palmette](https://norulab.com/garmin-watch-faces/palmette/) | [Rivage](https://norulab.com/garmin-watch-faces/rivage/) | $1.99 |
 
-**epix (Gen 2)** · [20 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=epix2&free=1#finder) · [Explore all compatible designs](https://norulab.com/en/watch-faces/garmin-collection/?model=epix2#finder) · [Install Phosphore from Connect IQ](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82)
+**epix (Gen 2)** · [20 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=epix2&free=1#finder) · [Explore all compatible designs](https://norulab.com/en/watch-faces/garmin-collection/?model=epix2#finder) · [Install Phosphore from Connect IQ](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82) · [Deutsch](https://github.com/Norulab/.github/blob/main/profile/epix2.de.md)
 
 **Venu 3** · [Browse compatible faces](https://norulab.com/en/watch-faces/garmin-collection/?model=venu3#finder) · [Free designs](https://norulab.com/en/watch-faces/garmin-collection/?model=venu3&free=1#finder) · [Phosphore](https://norulab.com/garmin-watch-faces/phosphore/) for seven-segment digits or [Fréquence](https://norulab.com/garmin-watch-faces/frequence/) for a 24-hour pressure chart.
 
