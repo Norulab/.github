@@ -47,7 +47,7 @@ Wear a Garmin? [Find 22 free watch faces](https://norulab.com/en/watch-faces/gar
 - [Grues de jade](https://norulab.com/garmin-watch-faces/grues-de-jade/) · [Connect IQ](https://apps.garmin.com/en-US/apps/2a8d344f-2a2b-4b7d-afe8-32374e397579) · €2.99 in France and Spain
 - [Tourbillon de forge](https://norulab.com/garmin-watch-faces/tourbillon-de-forge/) · [Connect IQ](https://apps.garmin.com/en-US/apps/02cf6553-d429-4c72-8b3a-bf65cc67953a) · €2.49 in France and Spain
 
-[Venu 4 settings · Français / Español / English](https://github.com/Norulab/.github/blob/main/profile/animations-venu4.md)
+[Garmin settings · Français / Español / English](https://github.com/Norulab/.github/blob/main/profile/animations-venu4.md)
 
 Both designs support the following models. Browse the compatible collection for your watch.
 
