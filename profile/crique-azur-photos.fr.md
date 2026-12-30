@@ -6,9 +6,13 @@ Enregistre le PNG sur ton téléphone. Le transfert sur montre reste à vérifie
 
 [Télécharger le PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · Dans Galaxy Wearable, ouvrez les cadrans et choisissez Photos. Touchez Modifier, puis Arrière-plan, + et Galerie. Choisissez Crique Azur, ajustez le cadrage et enregistrez.
 
+[Papier pour Wear OS · cadran payant](https://norulab.com/fr/cadrans/papier-wear-os/?from=galaxyphotos) · Pour les montres rondes sous Wear OS 4 ou ultérieur compatibles avec Watch Face Format version 1. L’heure suit le réglage 12 ou 24 heures de la montre.
+
 ## Google Pixel Watch
 
 [Télécharger le PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · Dans l’application Google Pixel Watch, ouvrez Cadrans, puis Ajouter et Photos. Sélectionnez Crique Azur dans Google Photos, ajoutez l’image et enregistrez le cadran.
+
+[Papier pour Wear OS · cadran payant](https://norulab.com/fr/cadrans/papier-wear-os/?from=pixelphotos) · Pour les montres rondes sous Wear OS 4 ou ultérieur compatibles avec Watch Face Format version 1. L’heure suit le réglage 12 ou 24 heures de la montre.
 
 ## Huawei Watch Fit / Fit new / Fit 2
 
