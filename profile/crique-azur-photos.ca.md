@@ -6,9 +6,13 @@ Desa el PNG al mòbil. Cal comprovar la transferència al rellotge.
 
 [Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · A Galaxy Wearable, obre les esferes del rellotge i tria Fotos o Imatges. Toca Edita, Fons, + i Galeria. Tria Crique Azur, ajusta’n l’enquadrament i desa els canvis.
 
+[Papier per a Wear OS · esfera de pagament](https://norulab.com/ca/esferes/papier-wear-os/?from=galaxyphotos) · Per a rellotges rodons amb Wear OS 4 o posterior compatibles amb Watch Face Format versió 1. L’hora segueix el format de 12 o 24 hores del rellotge.
+
 ## Google Pixel Watch
 
 [Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · A l’aplicació Google Pixel Watch, obre les esferes, toca Afegeix i tria Fotos. Selecciona Crique Azur a Google Fotos, afegeix la imatge i desa l’esfera.
+
+[Papier per a Wear OS · esfera de pagament](https://norulab.com/ca/esferes/papier-wear-os/?from=pixelphotos) · Per a rellotges rodons amb Wear OS 4 o posterior compatibles amb Watch Face Format versió 1. L’hora segueix el format de 12 o 24 hores del rellotge.
 
 ## Huawei Watch Fit / Fit new / Fit 2
 
