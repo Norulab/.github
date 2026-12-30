@@ -270,6 +270,13 @@ Español · [L’Atelier polaire](https://apps.garmin.com/es-ES/apps/e5a8e232-3d
 
 [Dernier tour](https://watchfacefinder.com/faces/dernier-tour-1957437a/) · [Ligne d’eau](https://watchfacefinder.com/faces/ligne-d-eau-7a9bc799/)
 
+**Four Garmin designs to explore** · Check your watch model on each page before buying.
+
+- [Méridien](https://norulab.com/garmin-watch-faces/meridien/) · Local time and a second city beneath a globe.
+- [Atlas boréal](https://norulab.com/garmin-watch-faces/atlas-boreal/) · An engraved Arctic map and an adjustable 24-hour indicator.
+- [Ligne d’eau](https://norulab.com/garmin-watch-faces/ligne-d-eau/) · Four glass digits fill with water as the minutes pass.
+- [Nervure](https://norulab.com/garmin-watch-faces/nervure/) · A malachite dial with four finishes and a small seconds hand.
+
 #### Papier on Wear OS
 
 <a href="https://norulab.com/en/watch-faces/papier-wear-os/"><img src="https://norulab.com/assets/portfolio/papier-wear-active.webp" width="180" alt="Papier on Wear OS with the screen awake"></a> <a href="https://norulab.com/en/watch-faces/papier-wear-os/"><img src="https://norulab.com/assets/portfolio/papier-wear-ambient.webp" width="180" alt="Papier in always-on mode"></a>
