@@ -284,6 +284,8 @@ Español · [L’Atelier polaire](https://apps.garmin.com/es-ES/apps/e5a8e232-3d
 
 <a href="https://apprater.net/a/papier-by-norulab"><img src="https://apprater.net/badge/papier-by-norulab.svg" width="175" height="40" alt="Papier by Norulab on AppRater"></a>
 
+<a href="https://nextrankhq.com/apps/papier-by-norulab"><img src="https://nextrankhq.com/embed/badge.svg?slug=papier-by-norulab" width="220" height="36" alt="Papier by Norulab on NextRankHQ"></a>
+
 #### NØX on Wear OS 6 and later
 
 <a href="https://norulab.com/en/watch-faces/nox/"><img src="https://norulab.com/assets/portfolio/nox-wear.webp" width="180" alt="NØX awake, a pale creature floating in a dark lagoon beneath the time"></a> <a href="https://norulab.com/en/watch-faces/nox/"><img src="https://norulab.com/assets/portfolio/nox-wear-ambient.webp" width="180" alt="NØX in always-on mode, the same creature reduced to a silhouette"></a>
@@ -291,6 +293,8 @@ Español · [L’Atelier polaire](https://apps.garmin.com/es-ES/apps/e5a8e232-3d
 The creature you shape in the Android game moves when your watch wakes. In the game’s workshop, choose to show it on your watch. [See both modes and get NØX on Google Play](https://norulab.com/en/watch-faces/nox/).
 
 <a href="https://apprater.net/a/n-x"><img src="https://apprater.net/badge/n-x.svg" width="175" height="40" alt="NØX on AppRater"></a>
+
+<a href="https://nextrankhq.com/apps/n-x"><img src="https://nextrankhq.com/embed/badge.svg?slug=n-x" width="220" height="36" alt="NØX on NextRankHQ"></a>
 
 For Garmin, [NØX Lagoon](https://norulab.com/garmin-watch-faces/nox-lagon/) is a separate free watch face.
 
