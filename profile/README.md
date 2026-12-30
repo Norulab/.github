@@ -24,6 +24,7 @@ For **AsteroidOS 2.2**, clone the [community catalogue](https://github.com/Aster
 
 - **Bauhaus and Atelier** · [English](https://norulab.com/en/watch-faces/#atelier-asteroidos) · [Français](https://norulab.com/fr/cadrans/#atelier-asteroidos) · [Español](https://norulab.com/es/esferas/#atelier-asteroidos) · [Català](https://norulab.com/ca/esferes/#atelier-asteroidos)
 - **Papier for 2.2** · [Community download](https://github.com/AsteroidOS/unofficial-watchfaces/tree/master/norulab-papier) · [Installation guide](https://wiki.asteroidos.org/index.php/Watchface_and_Package_Installation)
+- **AsteroidOS 2.2 sources** · [Bauhaus QML](https://raw.githubusercontent.com/AsteroidOS/unofficial-watchfaces/master/norulab-bauhaus/usr/share/asteroid-launcher/watchfaces/norulab-bauhaus.qml) · [Papier QML](https://raw.githubusercontent.com/AsteroidOS/unofficial-watchfaces/master/norulab-papier/usr/share/asteroid-launcher/watchfaces/norulab-papier.qml)
 
 For **AsteroidOS 2.0 and 2.1** (Qt 5), download [Papier](https://norulab.com/assets/portfolio/norulab-papier_1.0.2-r1_all.ipk) or the [Atelier collection of 15 faces](https://norulab.com/assets/portfolio/norulab-atelier_1.0.0-r1_all.ipk). Both are preview packages. The package index lists Papier only. For Atelier, use the direct download and follow the [Qt 5 instructions](https://norulab.com/en/watch-faces/#atelier-asteroidos-qt5).
 
