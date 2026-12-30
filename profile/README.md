@@ -339,6 +339,9 @@ For Garmin, [NØX Lagoon](https://norulab.com/garmin-watch-faces/nox-lagon/) is 
 
 [Compare 13 paid watch faces side by side · active and always-on views, Google Play prices in the US, France and Spain](https://github.com/Norulab/.github/blob/main/profile/wear-os.md)
 
+
+[Français · 13 cadrans Wear OS](https://github.com/Norulab/.github/blob/main/profile/wear-os.fr.md) · [Español · 13 esferas Wear OS](https://github.com/Norulab/.github/blob/main/profile/wear-os.es.md) · [Català · 13 esferes Wear OS](https://github.com/Norulab/.github/blob/main/profile/wear-os.ca.md)
+
 Five designs play a short animation when the face becomes visible. Each sequence runs for 24 frames in just under two seconds.
 
 [Grand-duc](https://norulab.com/en/watch-faces/#wear-grandduc) ([Google Play](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.grandduc)) · [Morpho](https://norulab.com/en/watch-faces/#wear-morpho) ([Google Play](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.morpho)) · [Jonque](https://norulab.com/en/watch-faces/#wear-jonque) ([Google Play](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.jonque)) · [Caldeira](https://norulab.com/en/watch-faces/#wear-caldeira) ([Google Play](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.caldeira)) · [Nervure](https://norulab.com/en/watch-faces/#wear-nervure) ([Google Play](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.nervure))
