@@ -63,7 +63,7 @@ Both designs support the following models. Browse the compatible collection for 
 
 [Venu 4 45 mm](https://norulab.com/en/watch-faces/garmin-collection/?model=venu445mm#finder) · [Venu X1](https://norulab.com/en/watch-faces/garmin-collection/?model=venux1#finder) · [Forerunner 165](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165#finder) · [Forerunner 265](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265#finder) · [fēnix 8 43 mm](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix843mm#finder)
 
-For a Forerunner 55, see [15 free alternatives](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55&free=1#finder).
+For a Forerunner 55, see [16 free alternatives](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55&free=1#finder).
 
 **Three Garmin pairs on Connect IQ** · Each paid design supports 107 of the 265 device references supported by its free counterpart. Check your model before buying. US prices.
 
@@ -147,7 +147,9 @@ Rivage · Crique Azur uses the same coastal drawing on four different screens. C
 
 [Filter free and paid watch faces by Garmin model](https://norulab.com/en/watch-faces/garmin-collection/#finder) or choose a design below to check compatibility. On a computer, expand **Open Connect IQ on my phone** on the product page and scan the QR code. On mobile, use the store button.
 
-**Forerunner** · [55 — free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55#finder) · [265 — all compatible designs](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265#finder) · [265 — free only](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265&free=1#finder) · [165 — 17 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165&free=1#finder) · [165 Music — 17 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165m&free=1#finder)
+**Forerunner** · [55 — free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55&free=1#finder) · [265 — all compatible designs](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265#finder) · [265 — free only](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265&free=1#finder) · [165 — 18 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165&free=1#finder) · [165 Music — 18 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165m&free=1#finder)
+
+[See Palmette in active and always-on mode on the Forerunner 265S](https://norulab.com/en/blog/free-garmin-watch-faces-venu-forerunner/). The guide compares free designs for the 165, 265 and 965.
 
 **Forerunner 265 · Four pairs to explore**
 
@@ -160,7 +162,7 @@ Each link opens the design on Norulab. The prices below are the US Connect IQ pr
 | [Éclisse](https://norulab.com/garmin-watch-faces/eclisse/) | [Double barillet](https://norulab.com/garmin-watch-faces/double-barillet/) | $1.99 |
 | [Palmette](https://norulab.com/garmin-watch-faces/palmette/) | [Rivage](https://norulab.com/garmin-watch-faces/rivage/) | $1.99 |
 
-**epix (Gen 2)** · [19 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=epix2&free=1#finder) · [Explore all compatible designs](https://norulab.com/en/watch-faces/garmin-collection/?model=epix2#finder) · [Install Phosphore from Connect IQ](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82)
+**epix (Gen 2)** · [20 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=epix2&free=1#finder) · [Explore all compatible designs](https://norulab.com/en/watch-faces/garmin-collection/?model=epix2#finder) · [Install Phosphore from Connect IQ](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82)
 
 **Venu 3** · [Browse compatible faces](https://norulab.com/en/watch-faces/garmin-collection/?model=venu3#finder) · [Free designs](https://norulab.com/en/watch-faces/garmin-collection/?model=venu3&free=1#finder) · [Phosphore](https://norulab.com/garmin-watch-faces/phosphore/) for seven-segment digits or [Fréquence](https://norulab.com/garmin-watch-faces/frequence/) for a 24-hour pressure chart.
 
@@ -168,7 +170,7 @@ Each link opens the design on Norulab. The prices below are the US Connect IQ pr
 
 **Venu 4 · Both sizes** · Follow the last 24 hours of available pressure readings with [Fréquence](https://norulab.com/garmin-watch-faces/frequence/), watch a fox cross the snow in [Poudreuse](https://norulab.com/garmin-watch-faces/poudreuse/) or follow the Moon in [Arc sélène](https://norulab.com/garmin-watch-faces/arc-selene/).
 
-**fēnix** · [7 Pro — 17 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix7pro&free=1#finder) · [8 43 mm — 19 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix843mm&free=1#finder)
+**fēnix** · [7 Pro — 18 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix7pro&free=1#finder) · [8 43 mm — 20 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?model=fenix843mm&free=1#finder)
 
 **New on Connect IQ** · [L’Atelier polaire](https://apps.garmin.com/en-US/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) shows local time or the time in one of 25 cities. [Révérence](https://apps.garmin.com/en-US/apps/187e5fc6-dafe-4906-acc1-a305b4049190) captures a dancer taking a bow. Check your watch model on each store page.
 
@@ -176,7 +178,7 @@ Each link opens the design on Norulab. The prices below are the US Connect IQ pr
 
 [Révérence · Choose a data profile or three individual readings](https://github.com/Norulab/.github/blob/main/profile/reverence.md)
 
-Both faces cost US$1.99 each in the US store. Compatible models include Forerunner 165 and 265, Venu 4, Venu X1 and fēnix 8 (43 mm). For a [Forerunner 55, browse compatible free designs](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55#finder).
+Both faces cost US$1.99 each in the US store. Compatible models include Forerunner 165 and 265, Venu 4, Venu X1 and fēnix 8 (43 mm). For a [Forerunner 55, browse compatible free designs](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55&free=1#finder).
 
 Français · [L’Atelier polaire](https://apps.garmin.com/fr-FR/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) · [Révérence](https://apps.garmin.com/fr-FR/apps/187e5fc6-dafe-4906-acc1-a305b4049190)  
 Español · [L’Atelier polaire](https://apps.garmin.com/es-ES/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) · [Révérence](https://apps.garmin.com/es-ES/apps/187e5fc6-dafe-4906-acc1-a305b4049190)
