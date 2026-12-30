@@ -293,6 +293,9 @@ All four support Forerunner 165, 165 Music, 265 and 265S, Venu 3 and 3S, both Ve
 
 [Polska · 13 tarcz Wear OS i ceny w Google Play](https://github.com/Norulab/.github/blob/main/profile/wear-os.pl.md)
 
+
+[Deutschland · 13 Zifferblätter](https://github.com/Norulab/.github/blob/main/profile/wear-os.de.md) · [Österreich · 13 Zifferblätter](https://github.com/Norulab/.github/blob/main/profile/wear-os.at.md) · [Nederland · 13 wijzerplaten](https://github.com/Norulab/.github/blob/main/profile/wear-os.nl.md)
+
 [日本 · Wear OS 文字盤13種類と Google Play の価格](https://github.com/Norulab/.github/blob/main/profile/wear-os.ja.md)
 
 
