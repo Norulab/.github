@@ -31,6 +31,7 @@ Die Liste gilt für die epix (Gen 2) mit den Gerätenummern 006-B3943-00 und 006
 
 ## Vier kostenpflichtige Alternativen
 
+Die Preise stammen aus der deutschen Connect-IQ-Ansicht vom 30. Dezember 2026. Garmin hat sie in US-Dollar angezeigt. Prüfe vor dem Kauf den Preis in deiner Landeswährung.
 
 - **Méridien** · 2,49 USD · Zwei Zeitzonen auf einem Zifferblatt · [Vorschau](https://norulab.com/garmin-watch-faces/meridien/) · [Connect IQ](https://apps.garmin.com/de-DE/apps/aae8c216-6918-4555-9f4a-d833b3656505)
 - **Fréquence** · 2,49 USD · Digitale Zeitanzeige · [Vorschau](https://norulab.com/garmin-watch-faces/frequence/) · [Connect IQ](https://apps.garmin.com/de-DE/apps/c36752bc-1865-47de-9452-51ebea9a430d)
