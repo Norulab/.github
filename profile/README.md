@@ -18,6 +18,12 @@ Choose a face in [the Pebble store collection](https://norulab.com/en/watch-face
 
 [Open Source Android Apps](https://github.com/pcqpcq/open-source-android-apps/blob/master/categories/android_wear.md) lists Papier and the [15-face Pebble collection](https://opensourceandroid.dev/wear-os/norulab-pebble-collection). [Download the PBW files](https://github.com/Norulab/pebble-collection/releases/latest) for installation from Android.
 
+**Android 11+ · microPebble** · Choose the installation guide for your download.
+
+**15-face collection** · [Català](https://norulab.com/ca/esferes/#atelier-micropebble) · [English](https://norulab.com/en/watch-faces/#atelier-micropebble) · [Español](https://norulab.com/es/esferas/#atelier-micropebble) · [Français](https://norulab.com/fr/cadrans/#atelier-micropebble)
+
+**Papier** · [Català](https://norulab.com/ca/esferes/#papier-micropebble) · [English](https://norulab.com/en/watch-faces/#papier-micropebble) · [Español](https://norulab.com/es/esferas/#papier-micropebble) · [Français](https://norulab.com/fr/cadrans/#papier-micropebble)
+
 **Motel 59** · Compare the animated neon sign on [Garmin](https://norulab.com/garmin-watch-faces/motel-59/) and [Pebble](https://norulab.com/en/watch-faces/#pebble-motel-59). Both editions are free.
 
 On AsteroidOS, [choose a single design for 2.2](https://norulab.com/en/watch-faces/#atelier-asteroidos) or [get all 15 in one preview package for 2.0 and 2.1](https://norulab.com/en/watch-faces/#atelier-asteroidos-qt5).
