@@ -295,6 +295,11 @@ All four support Forerunner 165, 165 Music, 265 and 265S, Venu 3 and 3S, both Ve
 
 [日本 · Wear OS 文字盤13種類と Google Play の価格](https://github.com/Norulab/.github/blob/main/profile/wear-os.ja.md)
 
+
+**Marqueterie · Wear OS 4+** · Choose walnut, oak or ebony. A sweep of light reveals the grain on wake. [Explore Marqueterie](https://norulab.com/en/watch-faces/#wear-marqueterie) · [Google Play · US$5.49](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.marqueterie&hl=en&gl=US)
+
+<a href="https://norulab.com/en/watch-faces/#wear-marqueterie"><img width="150" src="https://norulab.com/assets/portfolio/wear-marqueterie-active.png" alt="Marqueterie active display"> <img width="150" src="https://norulab.com/assets/portfolio/wear-marqueterie-ambient.png" alt="Marqueterie always-on display"></a>
+
 <a href="https://wearosfaces.com/developer/362859-norulab"><img src="https://raw.githubusercontent.com/Norulab/.github/main/profile/wearosfaces-follow.png" width="203" height="60" alt="Follow Norulab on WearOS Faces"></a>
 
 [![Papier by Norulab, best of the week of Dec 21, 2026 on applauncher.dev](https://applauncher.dev/badge/week/2026-W52/papier-by-norulab.svg)](https://applauncher.dev/apps/papier-by-norulab/)
