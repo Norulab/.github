@@ -115,6 +115,8 @@ Each link opens the design on Norulab. The prices below are the US Connect IQ pr
 
 [Choose a reference city · 25 cities in English, French and Spanish](https://github.com/Norulab/.github/blob/main/profile/atelier-polaire.md)
 
+[Révérence · Choose a data profile or three individual readings](https://github.com/Norulab/.github/blob/main/profile/reverence.md)
+
 Both faces cost US$1.99 each in the US store. Compatible models include Forerunner 165 and 265, Venu 4, Venu X1 and fēnix 8 (43 mm). For a [Forerunner 55, browse compatible free designs](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55#finder).
 
 Français · [L’Atelier polaire](https://apps.garmin.com/fr-FR/apps/e5a8e232-3df8-4dac-b0ce-35de5a70adab) · [Révérence](https://apps.garmin.com/fr-FR/apps/187e5fc6-dafe-4906-acc1-a305b4049190)  
