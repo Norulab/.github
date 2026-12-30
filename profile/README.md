@@ -244,6 +244,8 @@ Español · [L’Atelier polaire](https://apps.garmin.com/es-ES/apps/e5a8e232-3d
 
 [Compare four palettes and check your round watch before buying on Google Play](https://norulab.com/en/watch-faces/papier-wear-os/).
 
+**Wear OS 6 or later** · [Papier on WristForge Face Hub](https://wristforge.app/watch-faces/papier-by-norulab) is free. [See the Face Hub edition and installation notes](https://norulab.com/en/watch-faces/#papier-wristforge). The paid Google Play edition supports Wear OS 4 and later.
+
 [Polska · 13 tarcz Wear OS i ceny w Google Play](https://github.com/Norulab/.github/blob/main/profile/wear-os.pl.md)
 
 [日本 · Wear OS 文字盤13種類と Google Play の価格](https://github.com/Norulab/.github/blob/main/profile/wear-os.ja.md)
