@@ -154,6 +154,9 @@ Aligator manuals · [Watch GPS](https://www.aligator.cz/user/related_files/manua
 
 **Direct PNG downloads** · [Galaxy Watch / Pixel Watch](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Watch Fit / Fit 2](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · [Galaxy Fit3](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) · [Smart Band 11](https://norulab.com/assets/portfolio/rivage-crique-azur-212x520.png) · [Runmefit S5](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-s5.png) · [Runmefit GTS7](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-gts7.png)
 
+
+**Prism Photo · Wear OS 5 or later** · Save [Crique Azur](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) on your phone. Install [Prism](https://play.google.com/store/apps/details?id=com.loftymr.photogallery.wear.os.watch) on your Android phone and watch, select the image and send it to the watch. Choose [Prism Photo](https://play.google.com/store/apps/details?id=com.loftymr.photogallery.wear.os.watchface) for a single image or rotate an album every 30 minutes. [Norulab photo guide](https://norulab.com/en/watch-faces/crique-azur/).
+
 ### Install a preview
 
 - **Watchy v2.0 with Chronos** · [Send Papier as a ZIP with Chronos Manager](https://norulab.com/en/watch-faces/#papier-chronos-watchy). Keep the exact filename `papier.zip`. If your browser adds a number, rename it before uploading so Chronos can find the files. This route keeps your Chronos firmware. [Papier is now in the Chronos Watchy Faces catalog](https://github.com/fbiego/watchy_faces/blob/master/screens/README.md). [One physical Watchy v2.0 test](https://github.com/fbiego/dt78-esp32-firmware/issues/3#issuecomment-8196850427) by fbiego confirms transfer with Chronos Manager and a visible time and date. Restart behaviour still needs checking.
