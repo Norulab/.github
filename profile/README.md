@@ -96,6 +96,8 @@ For a Forerunner 55, see [15 free alternatives](https://norulab.com/en/watch-fac
 
 **Runmefit** · Choose the [S5 fitness band (80 × 160)](https://norulab.com/en/watch-faces/crique-azur/#runmefit-s5) or [GTS7 watch (320 × 386)](https://norulab.com/en/watch-faces/crique-azur/#runmefit-gts7) to download Crique Azur and see where to position the clock. For a custom design, [contact Norulab](https://norulab.com/en/watch-faces/#watch-face-licensing).
 
+[Setup instructions for each model](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.md)
+
 **Direct PNG downloads** · [Galaxy Watch / Pixel Watch](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Watch Fit / Fit 2](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · [Galaxy Fit3](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) · [Smart Band 11](https://norulab.com/assets/portfolio/rivage-crique-azur-212x520.png) · [Runmefit S5](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-s5.png) · [Runmefit GTS7](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-gts7.png)
 
 ### Install a preview
