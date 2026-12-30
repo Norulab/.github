@@ -40,6 +40,13 @@ On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, sw
 
 Wear a Garmin? [Find 22 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?free=1#finder) or [compare ten paid designs](https://norulab.com/en/watch-faces/#atelier-garmin). Select your model to check compatibility.
 
+**Two animated designs for Garmin** · On wake, the cranes lift off in sequence. Tourbillon de forge shows a mechanical movement. Compare the active and always-on displays on the Venu 4 simulator.
+
+[See both displays](https://raw.githubusercontent.com/Norulab/.github/5f4f41c3ffc5cf2d850ba327eba6ebf9c8720e92/profile/grues-tourbillon-venu4.png)
+
+- [Grues de jade](https://norulab.com/garmin-watch-faces/grues-de-jade/) · [Connect IQ](https://apps.garmin.com/en-US/apps/2a8d344f-2a2b-4b7d-afe8-32374e397579) · €2.99 in France and Spain
+- [Tourbillon de forge](https://norulab.com/garmin-watch-faces/tourbillon-de-forge/) · [Connect IQ](https://apps.garmin.com/en-US/apps/02cf6553-d429-4c72-8b3a-bf65cc67953a) · €2.49 in France and Spain
+
 **Three Garmin pairs on Connect IQ** · Each paid design supports 107 of the 265 device references supported by its free counterpart. Check your model before buying. US prices.
 
 - [Balise](https://apps.garmin.com/en-US/apps/56559d3e-8aad-4bbc-91a4-5bcfdcc00a84) · Free → [Méridien](https://apps.garmin.com/en-US/apps/aae8c216-6918-4555-9f4a-d833b3656505) · $2.49
