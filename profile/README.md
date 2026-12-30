@@ -272,6 +272,8 @@ Español · [L’Atelier polaire](https://apps.garmin.com/es-ES/apps/e5a8e232-3d
 
 **Four Garmin designs to explore** · Check your watch model on each page before buying.
 
+All four support Forerunner 165, 165 Music, 265 and 265S, Venu 3 and 3S, both Venu 4 sizes and Venu X1. For the Forerunner 255, 255S and their Music editions, or the fēnix 8 Solar 51 mm, choose Méridien, Ligne d’eau or Nervure. Atlas boréal does not support those models.
+
 - [Méridien](https://norulab.com/garmin-watch-faces/meridien/) · Local time and a second city beneath a globe.
 - [Atlas boréal](https://norulab.com/garmin-watch-faces/atlas-boreal/) · An engraved Arctic map and an adjustable 24-hour indicator.
 - [Ligne d’eau](https://norulab.com/garmin-watch-faces/ligne-d-eau/) · Four glass digits fill with water as the minutes pass.
