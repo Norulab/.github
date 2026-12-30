@@ -201,6 +201,12 @@ The creature you shape in the Android game moves when your watch wakes. In the g
 
 For Garmin, [NØX Lagoon](https://norulab.com/garmin-watch-faces/nox-lagon/) is a separate free watch face.
 
+**APP NAVI** · Read about these designs in English, Spanish or Japanese.
+
+- Papier · [English](https://appnavi.dev/en/apps/papier-by-norulab/) · [Español](https://appnavi.dev/es/apps/papier-by-norulab/) · [日本語](https://appnavi.dev/ja/apps/papier-by-norulab/)
+- Nervure · [English](https://appnavi.dev/en/apps/nervure-by-norulab/) · [Español](https://appnavi.dev/es/apps/nervure-by-norulab/) · [日本語](https://appnavi.dev/ja/apps/nervure-by-norulab/)
+- NØX · [English](https://appnavi.dev/en/apps/n-x/) · [Español](https://appnavi.dev/es/apps/n-x/) · [日本語](https://appnavi.dev/ja/apps/n-x/)
+
 #### Twelve more watch faces for Wear OS
 
 <a href="https://norulab.com/en/watch-faces/#wear-jonque"><img src="https://norulab.com/assets/portfolio/wear-jonque-active.png" width="116" alt="Jonque, a red sailboat between mountains"></a> <a href="https://norulab.com/en/watch-faces/#wear-grandduc"><img src="https://norulab.com/assets/portfolio/wear-grandduc-active.png" width="116" alt="Grand-duc, an owl above a digital clock"></a> <a href="https://norulab.com/en/watch-faces/#wear-morpho"><img src="https://norulab.com/assets/portfolio/wear-morpho-active.png" width="116" alt="Morpho, a blue butterfly with silver hands"></a> <a href="https://norulab.com/en/watch-faces/#wear-caldeira"><img src="https://norulab.com/assets/portfolio/wear-caldeira-active.png" width="116" alt="Caldeira, stacked digits above a volcano"></a>
