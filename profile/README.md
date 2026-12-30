@@ -14,6 +14,8 @@ We’re an independent studio in Spain. We design watch faces for screens rangin
 
 Choose a face in [the Pebble store collection](https://norulab.com/en/watch-faces/#atelier-pebble). Explore [Bauhaus](https://norulab.com/en/watch-faces/#pebble-bauhaus) and [Magnétique](https://norulab.com/en/watch-faces/#pebble-magnetique) with direct links to the Pebble Appstore. [Schedule a rotation with Shapeshifter](https://github.com/Norulab/pebble-collection#schedule-a-rotation-with-shapeshifter).
 
+[Open Source Android Apps](https://github.com/pcqpcq/open-source-android-apps/blob/master/categories/android_wear.md) lists Papier and the 15-face Pebble collection. [Download the PBW files](https://github.com/Norulab/pebble-collection/releases/latest) for installation from Android.
+
 **Motel 59** · Compare the animated neon sign on [Garmin](https://norulab.com/garmin-watch-faces/motel-59/) and [Pebble](https://norulab.com/en/watch-faces/#pebble-motel-59). Both editions are free.
 
 On AsteroidOS, [choose a single design for 2.2](https://norulab.com/en/watch-faces/#atelier-asteroidos) or [get all 15 in one preview package for 2.0 and 2.1](https://norulab.com/en/watch-faces/#atelier-asteroidos-qt5).
