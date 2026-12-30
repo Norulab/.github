@@ -142,7 +142,7 @@ Rivage · Crique Azur uses the same coastal drawing on four different screens. C
 
 **Mi Fitness · Crique Azur photo backgrounds** · [Français](https://github.com/Norulab/Band-and-Bip/blob/main/README.fr.md#fonds-photo-crique-azur-dans-mi-fitness) · [Español](https://github.com/Norulab/Band-and-Bip/blob/main/README.es.md#fondos-de-foto-crique-azur-en-mi-fitness) · [Català](https://github.com/Norulab/Band-and-Bip/blob/main/README.ca.md#fons-de-foto-crique-azur-a-mi-fitness)
 
-**Crique Azur on Amazfit** · [Eight photo guides for Zepp](https://github.com/Norulab/Band-and-Bip#amazfit-photo-backgrounds--crique-azur) · [简体中文](https://github.com/Norulab/Band-and-Bip/blob/main/README.zh-CN.md#amazfit-照片表盘--crique-azur). Choose your model before downloading the PNG.
+**Crique Azur on Amazfit** · [Eight photo guides for Zepp](https://github.com/Norulab/Band-and-Bip#amazfit-photo-backgrounds--crique-azur) · [简体中文](https://github.com/Norulab/Band-and-Bip/blob/main/README.zh-CN.md#amazfit-照片表盘--crique-azur) · [Français](https://github.com/Norulab/Band-and-Bip/blob/main/README.fr.md#fonds-photo-amazfit-dans-zepp) · [Español](https://github.com/Norulab/Band-and-Bip/blob/main/README.es.md#fondos-de-foto-amazfit-en-zepp) · [Català](https://github.com/Norulab/Band-and-Bip/blob/main/README.ca.md#fons-de-foto-amazfit-a-zepp). Choose your model before downloading the PNG.
 
 ### Paid editions
 
