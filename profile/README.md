@@ -141,6 +141,13 @@ The same 480 × 480 PNG can be used as a photo background for [ARMODD Silentwatc
 | SW-7209 | [356 × 400](https://raw.githubusercontent.com/Norulab/.github/3a13921c039f01d46f4bc7555cb12fcd5ac23391/profile/rivage-crique-azur-356x400.png) | [Page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7209%20IM.pdf#page=4) |
 | SW-7210 | [240 × 296](https://raw.githubusercontent.com/Norulab/.github/50b705572eac0bc211d5862a9022e5cc0a2077ef/profile/rivage-crique-azur-240x296.png) | [Page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7210%20IM.pdf#page=4) |
 
+**SW-7201 and SW-7202 · KODAK Smart** · [Download Crique Azur (412 × 412)](https://raw.githubusercontent.com/Norulab/.github/8387b1930cda4c64421a58c70bd600e79398776c/profile/rivage-crique-azur-412x412.png) and use the Album option above. [Manual, page 4](https://trendslifestyle.pl/manuals/smartwatch/IM%20SW-7201%26SW-7202.pdf#page=4).
+
+**KODAK Watch** · Open the third tab, tap Watch Faces and Edit, then swipe right to the last dial. Tap + and Choose from Album. Keep the phone nearby and the app open during transfer.
+
+- **SW-7222 and SW-7223** · [320 × 385 PNG](https://raw.githubusercontent.com/Norulab/.github/0b976e1ad4e190d0a1f9fec2754989d78809729f/profile/rivage-crique-azur-320x385.png) · [Manual, page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7222-23%20%20-%20%20Manual.pdf#page=4)
+- **SW-7224 and SW-7225** · [240 × 296 PNG](https://raw.githubusercontent.com/Norulab/.github/main/profile/rivage-crique-azur-240x296.png) · [Manual, page 4](https://trendslifestyle.pl/manuals/smartwatch/SW-7224-25%20%20-%20%20Manual.pdf#page=4)
+
 Aligator manuals · [Watch GPS](https://www.aligator.cz/user/related_files/manual_aligator_watch_gps_aw12_cz_sk_en_de_pl_hu.pdf#page=78) · [GPS Maps](https://www.aligator.cz/user/related_files/manualgpsmaps2027_cz_sk_en_de_pl_hu.pdf#page=70) · [Sport GPS](https://www.aligator.cz/user/related_files/manualsportgps_czskendeplhu.pdf#page=43). [More backgrounds from Norulab](https://norulab.com/en/watch-faces/crique-azur/).
 
 [Setup instructions for each model](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.md) · [Français](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.fr.md) · [Español](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.es.md) · [Català](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.ca.md)
