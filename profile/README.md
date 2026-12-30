@@ -40,6 +40,12 @@ On [wasp-os](https://norulab.com/en/watch-faces/#atelier-wasp) and Bangle.js, sw
 
 Wear a Garmin? [Find 22 free watch faces](https://norulab.com/en/watch-faces/garmin-collection/?free=1#finder) or [compare ten paid designs](https://norulab.com/en/watch-faces/#atelier-garmin). Select your model to check compatibility.
 
+**Three Garmin pairs on Connect IQ** · Each paid design supports 107 of the 265 device references supported by its free counterpart. Check your model before buying. US prices.
+
+- [Balise](https://apps.garmin.com/en-US/apps/56559d3e-8aad-4bbc-91a4-5bcfdcc00a84) · Free → [Méridien](https://apps.garmin.com/en-US/apps/aae8c216-6918-4555-9f4a-d833b3656505) · $2.49
+- [En marge](https://apps.garmin.com/en-US/apps/91fbd914-07ce-483f-baea-c048e8cdc5db) · Free → [Papier](https://apps.garmin.com/en-US/apps/ee3af2fc-dc16-4178-8491-b2b3469e9837) · $1.99
+- [Quai 08](https://apps.garmin.com/en-US/apps/61b9ae55-cffb-4514-a712-44e64c151cea) · Free → [Carrousel de minuit](https://apps.garmin.com/en-US/apps/faf86d8d-3174-40e0-b014-9e97082027a0) · $3.25
+
 **Méridien** · Switch between local time and a second time zone in the Sensor Watch Pro simulator. Try the [Classic LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/classic/firmware.html?lang=en) or [Custom LCD](https://norulab.com/assets/essais/meridien-sensor-watch-0.1.1/custom/firmware.html?lang=en) in your browser.
 
 **Apple Watch** · [Use Crique Azur with the Photos face](https://norulab.com/en/watch-faces/crique-azur/#apple-watch) or [open the Facer edition](https://www.facer.io/watchface/smIXzNeEsj) for watchOS 11 or later.
