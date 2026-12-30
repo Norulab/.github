@@ -214,6 +214,8 @@ Rivage · Crique Azur uses the same coastal drawing on four different screens. C
 
 **fēnix 6, 6 Pro and 6X Pro** · [Check all 12 part numbers before buying](https://github.com/Norulab/.github/blob/main/profile/fenix6.md) or find your free Phosphore USB file.
 
+**fēnix 6 series** · 20 part numbers, five Garmin profiles · [English](https://github.com/Norulab/.github/blob/main/profile/fenix6.md) · [Français](https://github.com/Norulab/.github/blob/main/profile/fenix6.fr.md) · [Español](https://github.com/Norulab/.github/blob/main/profile/fenix6.es.md)
+
 [See Palmette in active and always-on mode on the Forerunner 265S](https://norulab.com/en/blog/free-garmin-watch-faces-venu-forerunner/). The guide compares free designs for the 165, 265 and 965.
 
 **Forerunner 265 · Four pairs to explore**
