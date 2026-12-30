@@ -1,0 +1,33 @@
+# Crique Azur · Photo backgrounds for watches and bands
+
+Save the PNG to your phone first. The watch supplies the time. These steps are based on the manufacturer guides. Check the preview before applying the face.
+
+## Samsung Galaxy Watch
+
+[Download PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · In Galaxy Wearable, open Watch faces and select Photos. Tap Edit, then Background, + and Gallery. Choose Crique Azur, adjust the crop and save.
+
+## Google Pixel Watch
+
+[Download PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · In the Google Pixel Watch app, open Watch faces, then Add new and Photos. Select Crique Azur in Google Photos, tap Add and save the face.
+
+## Huawei Watch Fit / Fit new / Fit 2
+
+[Download PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · Save the PNG to your phone. In Huawei Health, open your device, then Watch faces → More → Mine → Gallery. If you see My faces, go through Manage local watch faces. Tap + to add the photo. Adjust the rectangular crop to keep the cream area behind the time. Save the face.
+
+## Samsung Galaxy Fit3
+
+[Download PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) · On the paired Android phone, open Galaxy Wearable and the Fit3 watch faces. Choose Photos, open the customisation options and select Crique Azur from the gallery. Check the crop and save.
+
+## Mi Fitness · Xiaomi Smart Band 11 / NFC
+
+[Download PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-212x520.png) · In Mi Fitness, open Device → Manage band displays → All → Custom. Download a custom display. Open its details, tap Edit → Add photo and select the PNG. Crop it, tap Save, then Apply to sync the band.
+
+## Runmefit S5
+
+[Download PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-s5.png) · Save the PNG to your phone. In Runmefit, open your device, then Watch Face Store → Photo Watch Faces → Add Background. Select Crique Azur from your photos. Place a dark clock in the cream area, check the preview and tap Set as Current Watch Face.
+
+## Runmefit GTS7
+
+[Download PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-gts7.png) · Save the PNG to your phone. In Runmefit, open your device, then Watch Face Store → Photo Watch Faces → Add Background. Select Crique Azur from your photos. Place a dark clock in the cream area, check the preview and tap Set as Current Watch Face.
+
+[Explore the Norulab watch collection](https://norulab.com/en/watch-faces/) · [Request a custom design](https://norulab.com/en/watch-faces/#watch-face-licensing)
