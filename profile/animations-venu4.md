@@ -8,41 +8,41 @@ Venu 4 41 / 45 mm · Venu X1 · Forerunner 165 / 265 / 265S / 965 · fēnix 8 43
 
 Pour réduire le mouvement au réveil, choisis la deuxième option d’animation. La troisième coupe l’animation. Le mouvement dure jusqu’à 1,6 seconde. Sur la Instinct 3 Solar 45 mm, le menu compact ne propose pas ce réglage.
 
-### [Grues de jade](https://norulab.com/garmin-watch-faces/grues-de-jade/)
+### [Grues de jade](https://norulab.com/garmin-watch-faces/fr/grues-de-jade/)
 
 - **Palette de couleurs** · Laque de jade / Minuit / Prunier
 - **Animation** · Activée / Douce / Désactivée
 - **Veille · Dessin** · Signature / Essentielle / Désactivée
 
-[Connect IQ](https://apps.garmin.com/en-US/apps/2a8d344f-2a2b-4b7d-afe8-32374e397579)
+[Connect IQ](https://apps.garmin.com/fr-FR/apps/2a8d344f-2a2b-4b7d-afe8-32374e397579)
 
-### [Tourbillon de forge](https://norulab.com/garmin-watch-faces/tourbillon-de-forge/)
+### [Tourbillon de forge](https://norulab.com/garmin-watch-faces/fr/tourbillon-de-forge/)
 
 - **Palette de couleurs** · Titane et cuivre / Céramique bleue / Ruthénium
 - **Animation** · Activée / Douce / Désactivée
 - **Veille · Dessin** · Signature / Essentielle
 
-[Connect IQ](https://apps.garmin.com/en-US/apps/02cf6553-d429-4c72-8b3a-bf65cc67953a)
+[Connect IQ](https://apps.garmin.com/fr-FR/apps/02cf6553-d429-4c72-8b3a-bf65cc67953a)
 
 ## Español
 
 Para reducir el movimiento al activar la pantalla, elige la segunda opción de animación. La tercera desactiva la animación. El movimiento dura hasta 1,6 segundos. En el Instinct 3 Solar 45 mm, el menú compacto no incluye esta opción.
 
-### [Grues de jade](https://norulab.com/garmin-watch-faces/grues-de-jade/)
+### [Grues de jade](https://norulab.com/garmin-watch-faces/es/grues-de-jade/)
 
 - **Paleta de colores** · Jade y bermellón / Medianoche / Ciruela
 - **Animación** · Activado / Suave / Desactivado
 - **Pantalla siempre activa · Diseño** · Detallada / Esencial / Desactivado
 
-[Connect IQ](https://apps.garmin.com/en-US/apps/2a8d344f-2a2b-4b7d-afe8-32374e397579)
+[Connect IQ](https://apps.garmin.com/es-ES/apps/2a8d344f-2a2b-4b7d-afe8-32374e397579)
 
-### [Tourbillon de forge](https://norulab.com/garmin-watch-faces/tourbillon-de-forge/)
+### [Tourbillon de forge](https://norulab.com/garmin-watch-faces/es/tourbillon-de-forge/)
 
 - **Paleta de colores** · Titanio y cobre / Cerámica azul / Rutenio
 - **Animación** · Activado / Suave / Desactivado
 - **Pantalla siempre activa · Diseño** · Detallada / Esencial
 
-[Connect IQ](https://apps.garmin.com/en-US/apps/02cf6553-d429-4c72-8b3a-bf65cc67953a)
+[Connect IQ](https://apps.garmin.com/es-ES/apps/02cf6553-d429-4c72-8b3a-bf65cc67953a)
 
 ## English
 
