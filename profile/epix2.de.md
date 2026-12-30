@@ -29,6 +29,15 @@ Die Liste gilt für die epix (Gen 2) mit den Gerätenummern 006-B3943-00 und 006
 | Siq | [Vorschau](https://norulab.com/garmin-watch-faces/siq/) | [Connect IQ](https://apps.garmin.com/de-DE/apps/8cdd10e7-1f1d-47cf-bf1f-9c7d62cfae08) |
 | Éclisse | [Vorschau](https://norulab.com/garmin-watch-faces/eclisse/) | [Connect IQ](https://apps.garmin.com/de-DE/apps/51b03997-dff3-4327-879a-b887cbafb613) |
 
+## Vier kostenpflichtige Alternativen
+
+Alle vier Designs unterstützen ebenfalls beide epix-Referenzen. Den aktuellen Preis siehst du in Connect IQ.
+
+- **Méridien** · Zwei Zeitzonen auf einem Zifferblatt · [Vorschau](https://norulab.com/garmin-watch-faces/meridien/) · [Connect IQ](https://apps.garmin.com/de-DE/apps/aae8c216-6918-4555-9f4a-d833b3656505)
+- **Fréquence** · Digitale Zeitanzeige · [Vorschau](https://norulab.com/garmin-watch-faces/frequence/) · [Connect IQ](https://apps.garmin.com/de-DE/apps/c36752bc-1865-47de-9452-51ebea9a430d)
+- **Régulateur Cobalt** · Getrennte Anzeigen für Stunden und Minuten · [Vorschau](https://norulab.com/garmin-watch-faces/regulateur-cobalt/) · [Connect IQ](https://apps.garmin.com/de-DE/apps/c87cbbc9-d466-46dd-ad6a-33190776a6f6)
+- **Rivage** · Sechs Küstenmotive · [Vorschau](https://norulab.com/garmin-watch-faces/rivage/) · [Connect IQ](https://apps.garmin.com/de-DE/apps/23fcf219-11c3-4425-af1d-89e260068845)
+
 ## Phosphore per USB installieren
 
 Für beide Gerätenummern ist die Datei `epix2/PHOSPHOR.prg` vorgesehen. [Anleitung und Download bei Norulab](https://github.com/Norulab/phosphore-connect-iq#install-on-your-watch) (Englisch).
