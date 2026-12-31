@@ -172,6 +172,8 @@ The same 480 × 480 PNG can be used as a photo background for [ARMODD Silentwatc
 
 **REDMI Watch · Mi Fitness** · [5](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-5) · [6 / 6 NFC](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-6) · [Crique Azur PNG · 432 × 514](https://norulab.com/assets/portfolio/rivage-crique-azur-432x514.png)
 
+**REDMI Watch 6 Lite · Mi Fitness** · [Crique Azur PNG · 410 × 502](https://raw.githubusercontent.com/Norulab/.github/461496a73a5ba0a5d0cffa9b8d8e01c8bdc71558/profile/rivage-crique-azur-410x502.png). Select Device → Manage watch faces → All → Custom. Download a photo face, choose Custom photo, crop the PNG, tap OK and Apply. [Xiaomi instructions](https://www.mi.com/global/support/faq/details/KA-728114/) · [Display specifications](https://www.mi.com/es/product/redmi-watch-6-lite/specs/). Physical transfer remains untested.
+
 **Xiaomi Smart Band · Mi Fitness** · [8](https://norulab.com/en/watch-faces/crique-azur/#mi-band-8) · [Crique Azur photo · 194 × 368 PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-194x368.png).
 
 **Xiaomi Smart Band · Mi Fitness** · [9](https://norulab.com/en/watch-faces/crique-azur/#mi-band-9) · [Crique Azur photo · 192 × 490 PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-192x490.png).
