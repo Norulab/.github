@@ -2,6 +2,8 @@
 
 Las once esferas son compatibles con ambos tamaños. Precios en euros para España y Francia.
 
+Los precios en euros siguen la [tabla de Garmin](https://developer.garmin.com/connect-iq/articles/monetization/Price_Points.html). Las fichas consultadas en Connect IQ mostraban dólares estadounidenses. Comprueba el precio de tu tienda antes de comprar.
+
 45 mm · 006-B4586-00 / 50 mm · 006-B4587-00
 
 | Esfera | Norulab | Connect IQ |
