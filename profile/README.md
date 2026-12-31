@@ -158,6 +158,20 @@ The same 480 × 480 PNG can be used as a photo background for [ARMODD Silentwatc
 
 **Hama FIT move · Fit Watch 4910 / 6910** · [Crique Azur PNG · 240 × 240](https://norulab.com/assets/portfolio/rivage-crique-azur-rond-240.png) · [Installation guide](https://norulab.com/en/watch-faces/crique-azur/#hama-fit-move).
 
+**OPPO Watch · HeyTap Health** · [41 mm](https://norulab.com/en/watch-faces/crique-azur/#oppo-watch-41) · [Crique Azur PNG · 320 × 360](https://norulab.com/assets/portfolio/rivage-crique-azur-320x360.png)
+
+**OPPO Watch · HeyTap Health** · [46 mm](https://norulab.com/en/watch-faces/crique-azur/#oppo-watch-46) · [Crique Azur PNG · 402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png)
+
+**OPPO Watch · OHealth** · [5](https://norulab.com/en/watch-faces/crique-azur/#oppo-watch-5) · [Crique Azur PNG · 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png)
+
+**REDMI Watch · Mi Fitness** · [2 Lite](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-2-lite) · [Crique Azur PNG · 320 × 360](https://norulab.com/assets/portfolio/rivage-crique-azur-320x360.png)
+
+**REDMI Watch · Mi Fitness** · [3](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-3) · [Crique Azur PNG · 390 × 450](https://norulab.com/assets/portfolio/rivage-crique-azur-390x450.png)
+
+**REDMI Watch · Mi Fitness** · [3 Active](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-3-active) · [4](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-4) · [5 Lite / 5 Active](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-5-lite-active) · [6 Active](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-6-active) · [Crique Azur PNG · 402 × 476](https://norulab.com/assets/portfolio/rivage-crique-azur-402x476.png)
+
+**REDMI Watch · Mi Fitness** · [5](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-5) · [6 / 6 NFC](https://norulab.com/en/watch-faces/crique-azur/#redmi-watch-6) · [Crique Azur PNG · 432 × 514](https://norulab.com/assets/portfolio/rivage-crique-azur-432x514.png)
+
 **Marsyu MT300 and LIGE U13 · H Band** · Save Crique Azur for the [MT300 (466 × 466 PNG)](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) or [U13 (320 × 386 PNG)](https://raw.githubusercontent.com/Norulab/.github/46e925ff1d81808965d19d374ddab3429e571607/profile/rivage-crique-azur-320x386.png). Choose a photo face for your paired watch in H Band. On the U13, open Line → Dial Settings → Settings of main interface style → Photo Watch Face. Check the crop before syncing. [MT300 guide](https://manuals.plus/asin/B0DDPCKT16) · [U13 guide](https://manuals.plus/lige/u13-smart-watch-manual).
 
 **Crafeny H6 VEE · H Band** · [Download Crique Azur (240 × 285 PNG)](https://raw.githubusercontent.com/Norulab/.github/75db3bf264cd30bde8c78ff018dfcbc0158166e8/profile/rivage-crique-azur-240x285.png). Save the image to your phone, open the paired H6 VEE in H Band and choose a photo watch face. Select Crique Azur and check the crop before syncing. [Model specifications](https://crafeny.com/collections/ecg-watches/products/crafeny-h6-smart-watch).
