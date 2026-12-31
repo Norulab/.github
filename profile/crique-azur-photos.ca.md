@@ -22,6 +22,14 @@ Desa el PNG al mòbil. Cal comprovar la transferència al rellotge.
 
 [Papier per a Wear OS · esfera de pagament](https://norulab.com/ca/esferes/papier-wear-os/?from=pixelphotos) · Per a rellotges rodons amb Wear OS 4 o posterior compatibles amb Watch Face Format versió 1. L’hora segueix el format de 12 o 24 hores del rellotge.
 
+## Apple Watch · Photo Complications, Pix, WatchAnything
+
+[Crique Azur · PNG 736 × 896](https://norulab.com/assets/portfolio/rivage-crique-azur-apple-watch.png) · Desa el PNG a l’iPhone i revisa l’enquadrament al rellotge.
+
+- [Photo Complications](https://apps.apple.com/us/app/photo-complications/id1542055186) · Importa el PNG des de Fotos i ajusta el zoom i la posició.
+- [Pix](https://apps.apple.com/us/app/pix-photos-for-watch/id6475564605) · Sincronitza la foto des de l’iPhone i tria-la per a la complicació.
+- [WatchAnything](https://apps.apple.com/us/app/watchanything-watch-faces/id1461710896) · Afegeix la foto i tria un espai rodó o ample.
+
 ## Huawei Watch Fit / Fit new / Fit 2
 
 [Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · Desa el PNG al telèfon. A Huawei Health, obre el dispositiu i ves a Esferes → Més → Les meves → Galeria. Si veus Les meves esferes, entra a Gestiona les esferes locals. Toca + per afegir la foto. Ajusta el retall rectangular perquè l’hora quedi sobre la zona de color crema. Desa l’esfera.
