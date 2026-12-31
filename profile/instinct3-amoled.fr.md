@@ -2,6 +2,8 @@
 
 Ces onze cadrans sont compatibles avec les deux tailles. Prix en euros pour la France et l’Espagne.
 
+Les prix en euros suivent le [barème Garmin](https://developer.garmin.com/connect-iq/articles/monetization/Price_Points.html). Les fiches consultées sur Connect IQ affichaient des dollars américains. Vérifie le prix dans ta boutique avant achat.
+
 45 mm · 006-B4586-00 / 50 mm · 006-B4587-00
 
 | Cadran | Norulab | Connect IQ |
