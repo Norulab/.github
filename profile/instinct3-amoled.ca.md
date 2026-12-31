@@ -2,6 +2,8 @@
 
 Les onze esferes són compatibles amb les dues mides. Preus en euros per a Espanya i França.
 
+Els preus en euros segueixen la [taula de Garmin](https://developer.garmin.com/connect-iq/articles/monetization/Price_Points.html). Les fitxes consultades a Connect IQ mostraven dòlars nord-americans. Comprova el preu de la teva botiga abans de comprar.
+
 45 mm · 006-B4586-00 / 50 mm · 006-B4587-00
 
 | Esfera | Norulab | Connect IQ |
