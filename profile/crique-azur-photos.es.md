@@ -8,6 +8,12 @@ Guarda el PNG en el teléfono. Falta comprobar la transferencia al reloj.
 
 [Papier para Wear OS · esfera de pago](https://norulab.com/es/esferas/papier-wear-os/?from=galaxyphotos) · Para relojes redondos con Wear OS 4 o posterior compatibles con Watch Face Format versión 1. La hora respeta el formato de 12 o 24 horas del reloj.
 
+## My Photo Circle · Wear OS
+
+[Descargar PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · Guarda el PNG en el teléfono y añádelo a My Photo Watch Frame. En el reloj, elige My Photo Circle y selecciona My Photo Watch Frame como complicación de foto. Coloca la hora arriba para dejar libres las olas o abajo para ver mejor el cielo.
+
+[Watch-go](https://watch-go.com/104/) · [My Photo Watch Frame](https://play.google.com/store/apps/details?id=com.watch_go.myphotowatchframe) · [My Photo Circle](https://play.google.com/store/apps/details?id=com.watch_go.my_photo_circle_wff)
+
 ## Google Pixel Watch
 
 [Descargar PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · En la aplicación Google Pixel Watch, abre Esferas de reloj, Añadir y Fotos. Selecciona Crique Azur en Google Fotos, añade la imagen y guarda la esfera.
