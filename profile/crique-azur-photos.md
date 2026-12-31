@@ -29,6 +29,8 @@ Save the PNG to your phone first. The watch supplies the time. These steps are b
 - [Photo Complications](https://apps.apple.com/us/app/photo-complications/id1542055186) · Import the PNG from Photos and adjust the zoom and position.
 - [Pix](https://apps.apple.com/us/app/pix-photos-for-watch/id6475564605) · Sync the photo from your iPhone and select it for the complication.
 - [WatchAnything](https://apps.apple.com/us/app/watchanything-watch-faces/id1461710896) · Add the photo and choose a round or wide slot.
+- [Imagez](https://apps.apple.com/us/app/imagez/id1486006091) · Choose the photo for the large rectangular complication.
+- [Wrist Photo](https://apps.apple.com/us/app/wrist-photo/id6762267016) · Install WristPhoto on your iPhone and watch. Select and crop the image on your iPhone, then add WristPhoto to a circular or corner slot.
 
 ## Huawei Watch Fit / Fit new / Fit 2
 
