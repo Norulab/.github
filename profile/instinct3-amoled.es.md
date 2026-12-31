@@ -19,3 +19,12 @@ Los precios en euros siguen la [tabla de Garmin](https://developer.garmin.com/co
 | Jardin du levant | [Vista previa](https://norulab.com/garmin-watch-faces/es/jardin-du-levant/) | [2,49 €](https://apps.garmin.com/es-ES/apps/8a45a3ed-02b0-47c8-9ab8-0c530f505803) |
 | Rosace de nuit | [Vista previa](https://norulab.com/garmin-watch-faces/es/rosace-de-nuit/) | [2,49 €](https://apps.garmin.com/es-ES/apps/0730bbd0-a900-42af-b2b9-99b1f4681815) |
 | Fleur de gel | [Vista previa](https://norulab.com/garmin-watch-faces/es/fleur-de-gel/) | [2,49 €](https://apps.garmin.com/es-ES/apps/8879b5a1-0f94-46eb-a651-b6c6b2b3ec68) |
+
+## Phosphore gratis · 1.5.0
+
+[Vista previa](https://norulab.com/garmin-watch-faces/es/phosphore/) · [Connect IQ](https://apps.garmin.com/es-ES/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82) · [Instalación USB](https://norulab.com/garmin-watch-faces/es/phosphore/#usb)
+
+Los dos archivos son idénticos. Elige la carpeta de tu reloj.
+
+- 45 mm · `instinct3amoled45mm/PHOSPHOR.prg`
+- 50 mm · `instinct3amoled50mm/PHOSPHOR.prg`
