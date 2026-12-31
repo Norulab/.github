@@ -14,6 +14,8 @@ Desa el PNG al mòbil. Cal comprovar la transferència al rellotge.
 
 [Watch-go](https://watch-go.com/104/) · [My Photo Watch Frame](https://play.google.com/store/apps/details?id=com.watch_go.myphotowatchframe) · [My Photo Circle](https://play.google.com/store/apps/details?id=com.watch_go.my_photo_circle_wff)
 
+[Papier per a Wear OS · esfera de pagament](https://norulab.com/ca/esferes/papier-wear-os/) · Per a rellotges rodons amb Wear OS 4 o posterior compatibles amb Watch Face Format versió 1. L’hora segueix el format de 12 o 24 hores del rellotge.
+
 ## Google Pixel Watch
 
 [Descarrega el PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · A l’aplicació Google Pixel Watch, obre les esferes, toca Afegeix i tria Fotos. Selecciona Crique Azur a Google Fotos, afegeix la imatge i desa l’esfera.
