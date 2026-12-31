@@ -210,6 +210,8 @@ Aligator manuals · [Watch GPS](https://www.aligator.cz/user/related_files/manua
 
 [Setup instructions for each model](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.md) · [Français](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.fr.md) · [Español](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.es.md) · [Català](https://github.com/Norulab/.github/blob/main/profile/crique-azur-photos.ca.md)
 
+**Crique Azur · 108 guides** · [English](https://github.com/Norulab/.github/blob/main/profile/rivage-index.en.md) · [Français](https://github.com/Norulab/.github/blob/main/profile/rivage-index.fr.md) · [Español](https://github.com/Norulab/.github/blob/main/profile/rivage-index.es.md) · [Català](https://github.com/Norulab/.github/blob/main/profile/rivage-index.ca.md)
+
 **Direct PNG downloads** · [Galaxy Watch / Pixel Watch](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · [Watch Fit / Fit 2](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · [Galaxy Fit3](https://norulab.com/assets/portfolio/rivage-crique-azur-galaxy-fit3.png) · [Smart Band 11](https://norulab.com/assets/portfolio/rivage-crique-azur-212x520.png) · [Runmefit S5](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-s5.png) · [Runmefit GTS7](https://norulab.com/assets/portfolio/rivage-crique-azur-runmefit-gts7.png)
 
 
