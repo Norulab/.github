@@ -29,6 +29,8 @@ Enregistre le PNG sur ton téléphone. Le transfert sur montre reste à vérifie
 - [Photo Complications](https://apps.apple.com/us/app/photo-complications/id1542055186) · Importe le PNG depuis Photos, puis ajuste le zoom et la position.
 - [Pix](https://apps.apple.com/us/app/pix-photos-for-watch/id6475564605) · Synchronise la photo depuis l’iPhone et choisis-la pour la complication.
 - [WatchAnything](https://apps.apple.com/us/app/watchanything-watch-faces/id1461710896) · Ajoute la photo et choisis un emplacement rond ou large.
+- [Imagez](https://apps.apple.com/us/app/imagez/id1486006091) · Choisis la photo pour la complication rectangulaire large.
+- [Wrist Photo](https://apps.apple.com/us/app/wrist-photo/id6762267016) · Installe WristPhoto sur l’iPhone et la montre. Sélectionne et recadre le fond sur l’iPhone, puis ajoute WristPhoto dans un emplacement rond ou d’angle.
 
 ## Huawei Watch Fit / Fit new / Fit 2
 
