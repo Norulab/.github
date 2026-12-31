@@ -22,6 +22,14 @@ Save the PNG to your phone first. The watch supplies the time. These steps are b
 
 [Papier for Wear OS · paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/?from=pixelphotos) · For round watches running Wear OS 4 or later with Watch Face Format version 1 support. The time follows your watch’s 12- or 24-hour setting.
 
+## Apple Watch · Photo Complications, Pix, WatchAnything
+
+[Crique Azur · PNG 736 × 896](https://norulab.com/assets/portfolio/rivage-crique-azur-apple-watch.png) · Save the PNG to your iPhone and check the crop on your watch.
+
+- [Photo Complications](https://apps.apple.com/us/app/photo-complications/id1542055186) · Import the PNG from Photos and adjust the zoom and position.
+- [Pix](https://apps.apple.com/us/app/pix-photos-for-watch/id6475564605) · Sync the photo from your iPhone and select it for the complication.
+- [WatchAnything](https://apps.apple.com/us/app/watchanything-watch-faces/id1461710896) · Add the photo and choose a round or wide slot.
+
 ## Huawei Watch Fit / Fit new / Fit 2
 
 [Download PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · Save the PNG to your phone. In Huawei Health, open your device, then Watch faces → More → Mine → Gallery. If you see My faces, go through Manage local watch faces. Tap + to add the photo. Adjust the rectangular crop to keep the cream area behind the time. Save the face.
