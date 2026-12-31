@@ -29,6 +29,8 @@ Desa el PNG al mòbil. Cal comprovar la transferència al rellotge.
 - [Photo Complications](https://apps.apple.com/us/app/photo-complications/id1542055186) · Importa el PNG des de Fotos i ajusta el zoom i la posició.
 - [Pix](https://apps.apple.com/us/app/pix-photos-for-watch/id6475564605) · Sincronitza la foto des de l’iPhone i tria-la per a la complicació.
 - [WatchAnything](https://apps.apple.com/us/app/watchanything-watch-faces/id1461710896) · Afegeix la foto i tria un espai rodó o ample.
+- [Imagez](https://apps.apple.com/us/app/imagez/id1486006091) · Tria la foto per a la complicació rectangular gran.
+- [Wrist Photo](https://apps.apple.com/us/app/wrist-photo/id6762267016) · Instal·la WristPhoto a l’iPhone i al rellotge. Tria i retalla la imatge a l’iPhone i afegeix WristPhoto a un espai circular o de cantonada.
 
 ## Huawei Watch Fit / Fit new / Fit 2
 
