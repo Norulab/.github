@@ -14,6 +14,8 @@ Save the PNG to your phone first. The watch supplies the time. These steps are b
 
 [Watch-go](https://watch-go.com/104/) · [My Photo Watch Frame](https://play.google.com/store/apps/details?id=com.watch_go.myphotowatchframe) · [My Photo Circle](https://play.google.com/store/apps/details?id=com.watch_go.my_photo_circle_wff)
 
+[Papier for Wear OS · paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/) · For round watches running Wear OS 4 or later with Watch Face Format version 1 support. The time follows your watch’s 12- or 24-hour setting.
+
 ## Google Pixel Watch
 
 [Download PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · In the Google Pixel Watch app, open Watch faces, then Add new and Photos. Select Crique Azur in Google Photos, tap Add and save the face.
