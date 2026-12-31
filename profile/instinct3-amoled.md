@@ -15,3 +15,12 @@ These eleven designs support both Instinct 3 AMOLED sizes. The Garmin store list
 | [Jardin du levant](https://norulab.com/garmin-watch-faces/jardin-du-levant/) | [Version 1.0.0](https://apps.garmin.com/en-US/apps/8a45a3ed-02b0-47c8-9ab8-0c530f505803) | $1.99 |
 | [Rosace de nuit](https://norulab.com/garmin-watch-faces/rosace-de-nuit/) | [Version 1.0.0](https://apps.garmin.com/en-US/apps/0730bbd0-a900-42af-b2b9-99b1f4681815) | $1.99 |
 | [Fleur de gel](https://norulab.com/garmin-watch-faces/fleur-de-gel/) | [Version 1.0.0](https://apps.garmin.com/en-US/apps/8879b5a1-0f94-46eb-a651-b6c6b2b3ec68) | $1.99 |
+
+## Free Phosphore · 1.5.0
+
+[Preview](https://norulab.com/garmin-watch-faces/phosphore/) · [Connect IQ](https://apps.garmin.com/en-US/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82) · [USB installation](https://norulab.com/garmin-watch-faces/phosphore/#usb)
+
+Both files are identical. Select the folder for your watch.
+
+- 45 mm · `instinct3amoled45mm/PHOSPHOR.prg`
+- 50 mm · `instinct3amoled50mm/PHOSPHOR.prg`
