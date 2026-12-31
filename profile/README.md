@@ -311,7 +311,7 @@ All four support Forerunner 165, 165 Music, 265 and 265S, Venu 3 and 3S, both Ve
 
 [Deutschland · 13 Zifferblätter](https://github.com/Norulab/.github/blob/main/profile/wear-os.de.md) · [Österreich · 13 Zifferblätter](https://github.com/Norulab/.github/blob/main/profile/wear-os.at.md) · [Nederland · 13 wijzerplaten](https://github.com/Norulab/.github/blob/main/profile/wear-os.nl.md) · [Italia · 13 quadranti](https://github.com/Norulab/.github/blob/main/profile/wear-os.it.md)
 
-[Portugal · 13 mostradores](https://github.com/Norulab/.github/blob/main/profile/wear-os.pt.md) · [Brasil · 13 mostradores](https://github.com/Norulab/.github/blob/main/profile/wear-os.br.md)
+[Portugal · 13 mostradores](https://github.com/Norulab/.github/blob/main/profile/wear-os.pt.md) · [Brasil · 13 mostradores](https://github.com/Norulab/.github/blob/main/profile/wear-os.br.md) · [India · 13 watch faces](https://github.com/Norulab/.github/blob/main/profile/wear-os.in.md)
 
 [日本 · Wear OS 文字盤13種類と Google Play の価格](https://github.com/Norulab/.github/blob/main/profile/wear-os.ja.md)
 
