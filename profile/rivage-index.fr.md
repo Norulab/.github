@@ -2,7 +2,7 @@
 
 [English](rivage-index.en.md) · [Español](rivage-index.es.md) · [Català](rivage-index.ca.md)
 
-[Norulab](https://norulab.com/fr/cadrans/crique-azur/) · [Rivage · Édition Garmin payante](https://norulab.com/garmin-watch-faces/rivage/)
+[Norulab](https://norulab.com/fr/cadrans/crique-azur/) · [Rivage · Édition Garmin payante](https://norulab.com/garmin-watch-faces/fr/rivage/) · [France · 2,49 €](https://apps.garmin.com/fr-FR/apps/23fcf219-11c3-4425-af1d-89e260068845)
 
 | Montre ou application | Fichier | Guide |
 |---|---|---|
