@@ -19,3 +19,11 @@ Compra única no Google Play. Preços verificados a 31 de dezembro de 2026. Para
 | [Papier](https://norulab.com/en/watch-faces/papier-wear-os/) | <img width="96" src="https://norulab.com/assets/portfolio/papier-wear-active.webp" alt="Papier active"> | <img width="96" src="https://norulab.com/assets/portfolio/papier-wear-ambient.webp" alt="Papier always-on">  | [2,59 €](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.papier&hl=pt_PT&gl=PT) |
 | [Émail boréal](https://norulab.com/en/watch-faces/#wear-emailboreal) | <img width="96" src="https://norulab.com/assets/portfolio/wear-emailboreal-active.png" alt="Émail boréal active"> | <img width="96" src="https://norulab.com/assets/portfolio/wear-emailboreal-ambient.png" alt="Émail boréal always-on">  | [4,99 €](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.emailboreal&hl=pt_PT&gl=PT) |
 | [Étage 24](https://norulab.com/en/watch-faces/#wear-etage24) | <img width="96" src="https://norulab.com/assets/portfolio/wear-etage24-active.png" alt="Étage 24 active"> | <img width="96" src="https://norulab.com/assets/portfolio/wear-etage24-ambient.png" alt="Étage 24 always-on">  | [3,09 €](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.etage24&hl=pt_PT&gl=PT) |
+
+## Como escolher um mostrador
+
+1. Confirma que o relógio tem ecrã redondo e Wear OS 4 ou posterior. Na página do Google Play, verifica se podes instalar o mostrador no teu relógio antes de comprar.
+2. Compara as duas imagens. No Papier, os algarismos continuam em destaque com o ecrã sempre ligado. No Nervure, vê se distingues os ponteiros sobre o desenho das folhas.
+3. Depois de instalar, mantém o dedo sobre o mostrador atual e procura a opção para adicionar outro. O percurso pode variar com o modelo. Consulta a [ajuda do Wear OS](https://support.google.com/wearos/answer/6140435?hl=pt-PT).
+
+[Ver o Papier em detalhe](https://norulab.com/en/watch-faces/papier-wear-os/) · [Ver o Nervure](https://norulab.com/en/watch-faces/#wear-nervure)
