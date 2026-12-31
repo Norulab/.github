@@ -8,6 +8,12 @@ Enregistre le PNG sur ton téléphone. Le transfert sur montre reste à vérifie
 
 [Papier pour Wear OS · cadran payant](https://norulab.com/fr/cadrans/papier-wear-os/?from=galaxyphotos) · Pour les montres rondes sous Wear OS 4 ou ultérieur compatibles avec Watch Face Format version 1. L’heure suit le réglage 12 ou 24 heures de la montre.
 
+## My Photo Circle · Wear OS
+
+[Télécharger le PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · Enregistre le PNG sur ton téléphone et ajoute-le dans My Photo Watch Frame. Sur la montre, choisis My Photo Circle et sélectionne My Photo Watch Frame comme complication photo. Place l’heure en haut pour dégager les vagues, ou en bas pour dégager le ciel.
+
+[Watch-go](https://watch-go.com/104/) · [My Photo Watch Frame](https://play.google.com/store/apps/details?id=com.watch_go.myphotowatchframe) · [My Photo Circle](https://play.google.com/store/apps/details?id=com.watch_go.my_photo_circle_wff)
+
 ## Google Pixel Watch
 
 [Télécharger le PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) · Dans l’application Google Pixel Watch, ouvrez Cadrans, puis Ajouter et Photos. Sélectionnez Crique Azur dans Google Photos, ajoutez l’image et enregistrez le cadran.
