@@ -22,6 +22,14 @@ Enregistre le PNG sur ton téléphone. Le transfert sur montre reste à vérifie
 
 [Papier pour Wear OS · cadran payant](https://norulab.com/fr/cadrans/papier-wear-os/?from=pixelphotos) · Pour les montres rondes sous Wear OS 4 ou ultérieur compatibles avec Watch Face Format version 1. L’heure suit le réglage 12 ou 24 heures de la montre.
 
+## Apple Watch · Photo Complications, Pix, WatchAnything
+
+[Crique Azur · PNG 736 × 896](https://norulab.com/assets/portfolio/rivage-crique-azur-apple-watch.png) · Enregistre le PNG sur ton iPhone. Vérifie le cadrage sur la montre avant de valider.
+
+- [Photo Complications](https://apps.apple.com/us/app/photo-complications/id1542055186) · Importe le PNG depuis Photos, puis ajuste le zoom et la position.
+- [Pix](https://apps.apple.com/us/app/pix-photos-for-watch/id6475564605) · Synchronise la photo depuis l’iPhone et choisis-la pour la complication.
+- [WatchAnything](https://apps.apple.com/us/app/watchanything-watch-faces/id1461710896) · Ajoute la photo et choisis un emplacement rond ou large.
+
 ## Huawei Watch Fit / Fit new / Fit 2
 
 [Télécharger le PNG](https://norulab.com/assets/portfolio/rivage-crique-azur-watch-fit.png) · Enregistre le PNG sur le téléphone. Dans Huawei Santé, ouvre la fiche du bracelet ou de la montre, puis Cadrans → Plus → Les miens → Galerie. Si tu vois Mes cadrans, passe par Gérer les cadrans locaux. Touche + pour ajouter la photo. Ajuste le recadrage rectangulaire en gardant la zone crème derrière l’heure. Enregistre le cadran.
