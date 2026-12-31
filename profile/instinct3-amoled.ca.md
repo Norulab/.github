@@ -19,3 +19,12 @@ Els preus en euros segueixen la [taula de Garmin](https://developer.garmin.com/c
 | Jardin du levant | [Previsualització](https://norulab.com/ca/esferes/colleccio-garmin/jardin-du-levant/) | [2,49 €](https://apps.garmin.com/es-ES/apps/8a45a3ed-02b0-47c8-9ab8-0c530f505803) |
 | Rosace de nuit | [Previsualització](https://norulab.com/ca/esferes/colleccio-garmin/rosace-de-nuit/) | [2,49 €](https://apps.garmin.com/es-ES/apps/0730bbd0-a900-42af-b2b9-99b1f4681815) |
 | Fleur de gel | [Previsualització](https://norulab.com/ca/esferes/colleccio-garmin/fleur-de-gel/) | [2,49 €](https://apps.garmin.com/es-ES/apps/8879b5a1-0f94-46eb-a651-b6c6b2b3ec68) |
+
+## Phosphore gratuït · 1.5.0
+
+[Previsualització](https://norulab.com/ca/esferes/colleccio-garmin/phosphore/) · [Connect IQ](https://apps.garmin.com/es-ES/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82) · [Instal·lació USB](https://norulab.com/ca/esferes/colleccio-garmin/phosphore/#usb)
+
+Els dos fitxers són idèntics. Tria la carpeta del rellotge.
+
+- 45 mm · `instinct3amoled45mm/PHOSPHOR.prg`
+- 50 mm · `instinct3amoled50mm/PHOSPHOR.prg`
