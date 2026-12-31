@@ -138,6 +138,14 @@ The same 480 × 480 PNG can be used as a photo background for [ARMODD Silentwatc
 
 **COLMI · FitCloudPro** · [C81 portrait background (410 × 502 PNG)](https://raw.githubusercontent.com/Norulab/.github/461496a73a5ba0a5d0cffa9b8d8e01c8bdc71558/profile/rivage-crique-azur-410x502.png) · [M42 round background (466 × 466 PNG)](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png). [COLMI C81](https://www.colmi.info/products/colmi-c81-smartwatch) supports custom wallpaper. For the [M42](https://www.colmi.info/products/colmi-m42-smartwatch), check that your firmware offers a photo option first. Save the PNG and follow the [FitCloudPro photo instructions](https://fitcloud.pro/docs/faqs/watch-face/customize-watch-face). Check the crop before syncing. Neither model has been tested on hardware by Norulab.
 
+**CMF Watch Pro 2 / Watch 3 Pro** · [Crique Azur PNG · 466 × 466](https://norulab.com/assets/portfolio/rivage-crique-azur-cmf-album.png) · [Installation guide](https://norulab.com/en/watch-faces/crique-azur/#cmf-album).
+
+**Octandra Move 2 · VeryFit** · [Crique Azur PNG · 240 × 284](https://norulab.com/assets/portfolio/rivage-crique-azur-idw13-photo.png) · [Installation guide](https://norulab.com/en/watch-faces/crique-azur/#veryfit-move-2).
+
+**MyKronoz ZeTime** · [Crique Azur PNG · 240 × 240](https://norulab.com/assets/portfolio/rivage-crique-azur-zetime.png) · [Installation guide](https://norulab.com/en/watch-faces/crique-azur/#zetime).
+
+**Fossil Hybrid HR / Skagen Jorn Hybrid HR** · [Crique Azur PNG · 240 × 240](https://norulab.com/assets/portfolio/rivage-crique-azur-hybrid-hr.png) · [Installation guide](https://norulab.com/en/watch-faces/crique-azur/#hybrid-hr).
+
 **Marsyu MT300 and LIGE U13 · H Band** · Save Crique Azur for the [MT300 (466 × 466 PNG)](https://norulab.com/assets/portfolio/rivage-crique-azur-466x466.png) or [U13 (320 × 386 PNG)](https://raw.githubusercontent.com/Norulab/.github/46e925ff1d81808965d19d374ddab3429e571607/profile/rivage-crique-azur-320x386.png). Choose a photo face for your paired watch in H Band. On the U13, open Line → Dial Settings → Settings of main interface style → Photo Watch Face. Check the crop before syncing. [MT300 guide](https://manuals.plus/asin/B0DDPCKT16) · [U13 guide](https://manuals.plus/lige/u13-smart-watch-manual).
 
 **Crafeny H6 VEE · H Band** · [Download Crique Azur (240 × 285 PNG)](https://raw.githubusercontent.com/Norulab/.github/75db3bf264cd30bde8c78ff018dfcbc0158166e8/profile/rivage-crique-azur-240x285.png). Save the image to your phone, open the paired H6 VEE in H Band and choose a photo watch face. Select Crique Azur and check the crop before syncing. [Model specifications](https://crafeny.com/collections/ecg-watches/products/crafeny-h6-smart-watch).
