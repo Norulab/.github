@@ -19,3 +19,11 @@ Compra única no Google Play. Preços verificados em 31 de dezembro de 2026. Par
 | [Papier](https://norulab.com/en/watch-faces/papier-wear-os/) | <img width="96" src="https://norulab.com/assets/portfolio/papier-wear-active.webp" alt="Papier active"> | <img width="96" src="https://norulab.com/assets/portfolio/papier-wear-ambient.webp" alt="Papier always-on">  | [R$ 12,99](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.papier&hl=pt_BR&gl=BR) |
 | [Émail boréal](https://norulab.com/en/watch-faces/#wear-emailboreal) | <img width="96" src="https://norulab.com/assets/portfolio/wear-emailboreal-active.png" alt="Émail boréal active"> | <img width="96" src="https://norulab.com/assets/portfolio/wear-emailboreal-ambient.png" alt="Émail boréal always-on">  | [R$ 24,99](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.emailboreal&hl=pt_BR&gl=BR) |
 | [Étage 24](https://norulab.com/en/watch-faces/#wear-etage24) | <img width="96" src="https://norulab.com/assets/portfolio/wear-etage24-active.png" alt="Étage 24 active"> | <img width="96" src="https://norulab.com/assets/portfolio/wear-etage24-ambient.png" alt="Étage 24 always-on">  | [R$ 14,99](https://play.google.com/store/apps/details?id=com.norulab.watchfaces.etage24&hl=pt_BR&gl=BR) |
+
+## Como escolher e instalar
+
+1. Confira se o relógio tem tela redonda e Wear OS 4 ou superior. Antes da compra, selecione o relógio na Google Play e confira se a instalação está disponível.
+2. Compare as imagens. O Papier mantém os números em destaque na tela sempre ligada. No Nervure, observe como os ponteiros aparecem sobre as folhas. Os preços acima são para compra única.
+3. Depois da instalação, toque no mostrador atual e mantenha o dedo pressionado. Deslize até a opção de adicionar um mostrador e escolha o novo modelo. O caminho pode variar. Consulte a [Ajuda do Wear OS](https://support.google.com/wearos/answer/6140435?hl=pt-BR).
+
+[Conheça o Papier](https://norulab.com/en/watch-faces/papier-wear-os/) · [Veja o Nervure](https://norulab.com/en/watch-faces/#wear-nervure)
