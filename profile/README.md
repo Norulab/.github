@@ -265,6 +265,8 @@ Español · [L’Atelier polaire](https://apps.garmin.com/es-ES/apps/e5a8e232-3d
 
 **At dusk** · Watch the moon rise on [Arc sélène](https://norulab.com/garmin-watch-faces/arc-selene/) and [Heures de Passy](https://norulab.com/garmin-watch-faces/heures-de-passy/), or follow a fox across the snow on [Poudreuse](https://norulab.com/garmin-watch-faces/poudreuse/). Français · [Arc sélène](https://norulab.com/garmin-watch-faces/fr/arc-selene/) · [Heures de Passy](https://norulab.com/garmin-watch-faces/fr/heures-de-passy/) · [Poudreuse](https://norulab.com/garmin-watch-faces/fr/poudreuse/).
 
+**Instinct 3 AMOLED · 45 and 50 mm** · [Compare eleven designs, including Arc sélène, with US prices and direct Connect IQ links](https://github.com/Norulab/.github/blob/main/profile/instinct3-amoled.md).
+
 **Heures vives** · Eight new Garmin watch faces. Check your model and preview each design before opening Connect IQ.
 
 [Portulan](https://norulab.com/garmin-watch-faces/portulan/) · [Diapason](https://norulab.com/garmin-watch-faces/diapason/) · [Panache royal](https://norulab.com/garmin-watch-faces/panache-royal/) · [Souffle bleu](https://norulab.com/garmin-watch-faces/souffle-bleu/) · [Transmission RS](https://norulab.com/garmin-watch-faces/transmission-rs/) · [Jardin du levant](https://norulab.com/garmin-watch-faces/jardin-du-levant/) · [Rosace de nuit](https://norulab.com/garmin-watch-faces/rosace-de-nuit/) · [Fleur de gel](https://norulab.com/garmin-watch-faces/fleur-de-gel/)
