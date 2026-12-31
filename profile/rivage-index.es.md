@@ -2,7 +2,7 @@
 
 [English](rivage-index.en.md) · [Français](rivage-index.fr.md) · [Català](rivage-index.ca.md)
 
-[Norulab](https://norulab.com/es/esferas/crique-azur/) · [Rivage · Edición de pago para Garmin](https://norulab.com/garmin-watch-faces/rivage/)
+[Norulab](https://norulab.com/es/esferas/crique-azur/) · [Rivage · Edición de pago para Garmin](https://norulab.com/garmin-watch-faces/es/rivage/) · [España · 2,49 €](https://apps.garmin.com/es-ES/apps/23fcf219-11c3-4425-af1d-89e260068845)
 
 | Reloj o aplicación | Archivo | Guía |
 |---|---|---|
